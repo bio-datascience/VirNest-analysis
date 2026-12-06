@@ -1,0 +1,15 @@
+"study","method","model","stored_mean","refit_mean","max_abs_diff","identical","seconds"
+"crc","vcontact2","LC",0.531325,0.531325,0,TRUE,306
+"crc","vcontact3","LC",0.62925,0.62925,0,TRUE,285
+"crc","vcontact3","trac",0.637715,0.637715,0,TRUE,364
+"crc","virnest","LC",0.535224,0.535224,0,TRUE,97
+"crc","virnest","trac",0.519691,0.519691,0,TRUE,175
+"crc","virnestmg","LC",0.58608,0.58608,0,TRUE,115
+"crc","virnestmg","trac",0.681599,0.681599,0,TRUE,185
+"ibd","vcontact2","LC",0.642647,0.642647,0,TRUE,67
+"ibd","vcontact3","LC",0.609784,0.609784,0,TRUE,67
+"ibd","vcontact3","trac",0.64461,0.64461,0,TRUE,72
+"ibd","virnest","LC",0.681412,0.681412,0,TRUE,188
+"ibd","virnest","trac",0.7184,0.7184,0,TRUE,217
+"ibd","virnestmg","LC",0.737104,0.737104,0,TRUE,146
+"ibd","virnestmg","trac",0.744905,0.744905,0,TRUE,130

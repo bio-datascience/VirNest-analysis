@@ -1,0 +1,35 @@
+# VirNest 0.1.0 environment: the manuscript's vOTU runs (make votus).
+# Versions as recorded on Colab (env/colab_environment_specification/, 17 Oct 2026).
+# Linux (linux-64) reproduces the manuscript's partitions; macOS gives different ones.
+#   conda env create -f env/virnest_0.1.0.yml
+#   make votus RUNS="ibd_virnest" VIRNEST_PY=$(conda run -n virnest-0.1.0 which python)
+name: virnest-0.1.0
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.10
+  - graph-tool=2.67
+  - unifrac=1.3
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - scikit-bio=0.7.3
+  - biom-format=2.1.17
+  - networkx=3.4.2
+  - setuptools<82
+  - pandas
+  - matplotlib-base
+  - seaborn
+  - scikit-learn
+  - biopython
+  - toytree
+  - typer
+  - rich
+  - pyyaml
+  - requests
+  - h5py
+  - pip
+  - pip:
+      - --no-deps
+      - ./runtime/package/virnest-0.1.0-py3-none-any.whl

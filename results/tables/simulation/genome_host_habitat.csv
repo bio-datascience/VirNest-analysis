@@ -1,0 +1,274 @@
+genome,family,host_class,habitat,db_host,db_sample,host_source,virnest_group,virnestmg_group,min_unifrac_to_zobell,min_unifrac_to_kyano,mg_unifrac_edges_to_zobell,mg_unifrac_edges_to_kyano,mg_jaccard_edges_to_zobell,mg_jaccard_edges_to_kyano
+GU071102.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL1A,,database,with Zobellviridae,with Kyanoviridae,0.87948716,0.95410806,0,25,0,25
+GU071104.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL2A,,database,with Zobellviridae,with Kyanoviridae,0.82425743,0.944375,4,26,4,26
+HQ337022.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL2A,,database,with Zobellviridae,with Kyanoviridae,0.8447368,0.9440298,4,25,4,25
+GU071100.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus str. MIT 9515,,database,with Zobellviridae,with Kyanoviridae,0.8479381,0.944362,4,25,4,25
+HQ332140.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus subsp. pastoris str. CCMP1986,,database,with Zobellviridae,with Kyanoviridae,0.8680203,0.93657905,0,18,0,18
+AY939843.2,Autographiviridae,cyanobacterial,marine,Prochlorococcus,,database,with Zobellviridae,with Kyanoviridae,0.8815789,0.9418429,0,17,0,17
+GU071107.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp. WH 8017,,database,with Zobellviridae,with Kyanoviridae,0.88281244,0.9451952,0,17,0,17
+HQ332137.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus,,database,with Zobellviridae,with Kyanoviridae,0.87837833,0.9462121,0,17,0,17
+HQ316584.1,Autographiviridae,cyanobacterial,marine,Prochlorococcus marinus subsp. marinus str. CCMP1375,,database,with Zobellviridae,with Kyanoviridae,0.88859415,0.95583826,0,1,0,1
+EF372997.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp. WH 8109,,database,with Zobellviridae,with Kyanoviridae,0.84488446,0.9672399,0,3,0,3
+KC310805.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.81249994,0.96041167,4,8,4,8
+KC310806.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp. CB0208,,database,with Zobellviridae,with Kyanoviridae,0.7915309,0.967923,4,0,4,0
+AF338467.2,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.8333333,0.97070783,0,0,0,0
+MH540083.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.8897637,0.94847596,0,9,0,9
+HQ633062.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp. CB0101,,database,with Zobellviridae,with Kyanoviridae,0.88068175,0.9553428,0,9,0,9
+HM559717.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp. CB0101,,database,with Zobellviridae,with Kyanoviridae,0.8647058,0.9464856,0,9,0,9
+MK016662.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.86743516,0.9492868,0,10,0,10
+HQ317389.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.8544973,0.9534523,0,33,0,33
+HQ317388.1,Autographiviridae,cyanobacterial,marine,Synechococcus sp.,,database,with Zobellviridae,with Kyanoviridae,0.88366336,0.9494008,0,28,0,28
+MG878892.2,Autographiviridae,other named host,not marine,Salmonella enterica,,database,own family only,own family only,0.9004975,0.98117644,1,0,1,0
+MH992513.1,Autographiviridae,other named host,not marine,Aeromonas hydrophila,,database,own family only,own family only,0.93167704,0.9839486,0,0,0,0
+KT949345.1,Autographiviridae,other named host,not marine,Aeromonas hydrophila; Aeromonas hydrophila subsp. hydrophila ATCC 7966,,database,own family only,own family only,0.91962177,0.98454404,1,0,1,0
+MH179473.2,Autographiviridae,other named host,not marine,Aeromonas hydrophila subsp. hydrophila ATCC 7966,,database,own family only,own family only,0.9061033,0.9815242,1,0,1,0
+JN651747.1,Autographiviridae,other named host,not marine,Aeromonas salmonicida subsp. salmonicida,,database,own family only,own family only,0.91727495,0.9843993,1,0,1,0
+MF683623.1,Autographiviridae,other named host,not marine,Aeromonas hydrophila subsp. hydrophila,,database,own family only,own family only,0.91727495,0.9843993,1,0,1,0
+LN878149.1,Autographiviridae,other named host,not marine,Cronobacter condimenti; Cronobacter dublinensis subsp. dublinensis LMG 23823; Cronobacter malonaticus; Cronobacter muytjensii ATCC 51329; Cronobacter turicensis,,database,own family only,own family only,0.9217603,0.9867291,1,0,1,0
+KC107834.1,Autographiviridae,other named host,not marine,Cronobacter malonaticus; Cronobacter sakazakii,,database,own family only,own family only,0.91939545,0.98660356,1,0,1,0
+KY318515.1,Autographiviridae,other named host,not marine,Yersinia bercovieri; Yersinia enterocolitica; Yersinia frederiksenii; Yersinia intermedia; Yersinia kristensenii; Yersinia mollaretii,,database,own family only,own family only,0.90338165,0.9813519,1,0,1,0
+HE956710.2,Autographiviridae,other named host,not marine,Yersinia,,database,own family only,own family only,0.91727495,0.9843993,1,0,1,0
+KX756572.1,Autographiviridae,other named host,not marine,Pectobacterium carotovorum,,database,own family only,own family only,0.91283286,0.982866,1,0,1,0
+MK053931.3,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.91283286,0.982866,1,0,1,0
+KT184661.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica,,database,own family only,own family only,0.9104477,0.9843137,1,0,1,0
+HE956707.2,Autographiviridae,other named host,not marine,Yersinia enterocolitica (type O:3),,database,own family only,own family only,0.9104477,0.9843137,1,0,1,0
+KX397280.1,Autographiviridae,other named host,not marine,Alphaproteobacteria,,database,own family only,own family only,0.9178886,0.9867004,3,0,3,0
+JX483874.1,Autographiviridae,other named host,not marine,Rhizobium etli,,database,own family only,own family only,0.922865,0.983908,1,0,1,0
+JX483880.1,Autographiviridae,other named host,not marine,Rhizobium etli,,database,own family only,own family only,0.922865,0.983908,1,0,1,0
+JX483879.1,Autographiviridae,other named host,not marine,Rhizobium etli,,database,own family only,own family only,0.922865,0.983908,1,0,1,0
+MF403006.1,Autographiviridae,other named host,not marine,Agrobacterium tumefaciens,,database,own family only,own family only,0.9034852,0.9893292,1,0,1,0
+MF403005.1,Autographiviridae,other named host,not marine,Agrobacterium tumefaciens,,database,own family only,own family only,0.9064935,0.98942596,1,0,1,0
+KY065149.1,Autographiviridae,other named host,marine,Vibrio cholerae O1 biovar El Tor; Vibrio cholerae O139,,database,own family only,with Zobellviridae,0.8847262,0.986842,1,0,1,0
+MF278336.1,Autographiviridae,other named host,marine,Alteromonas sp.,,database,own family only,own family only,0.85597825,0.9810318,3,0,3,0
+MG592574.1,Autographiviridae,other named host,marine,Vibrio cyclitrophicus,,database,own family only,own family only,0.9194444,0.9899846,3,0,3,0
+KY316062.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.950495,0.98587364,1,0,1,0
+KC853746.1,Autographiviridae,other named host,not marine,Burkholderia cenocepacia,,database,own family only,own family only,0.920398,0.9850299,2,0,2,0
+AB983711.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.9285714,0.97809666,1,4,1,4
+AB920995.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.9321608,0.98361874,1,4,1,4
+AB451219.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.9222798,0.987082,2,0,2,0
+MG652450.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.91511935,0.9862909,2,0,2,0
+KY464836.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.92544985,0.9878696,1,0,1,0
+HG793132.1,Autographiviridae,other named host,not marine,Burkholderia pseudomallei 1710a; Burkholderia pseudomallei 576; Burkholderia pseudomallei K96243; Burkholderia pseudomallei MSHR491,,database,own family only,own family only,0.94230765,0.97915107,1,10,1,10
+MT740728.1,Autographiviridae,other named host,not marine,Ralstonia pseudosolanacearum,,database,own family only,own family only,0.9473684,0.9878696,1,0,1,0
+KF626667.1,Autographiviridae,other named host,not marine,Xylella fastidiosa,,database,own family only,own family only,0.92571425,0.98722756,2,0,2,0
+KU595433.1,Autographiviridae,other named host,not marine,Xanthomonas arboricola pv. juglandis,,database,own family only,own family only,0.92571425,0.98722756,2,0,2,0
+KU595432.1,Autographiviridae,other named host,not marine,Xanthomonas arboricola pv. juglandis,,database,own family only,own family only,0.91644204,0.98419863,1,0,1,0
+KX066068.1,Autographiviridae,other named host,not marine,Pseudomonas,,database,own family only,own family only,0.9370277,0.9835205,1,0,1,0
+MG775261.1,Autographiviridae,other named host,not marine,Pseudomonas sp.,,database,own family only,own family only,0.9135802,0.9835205,2,0,2,0
+JN991020.1,Autographiviridae,other named host,not marine,Pseudomonas tolaasii,,database,own family only,own family only,0.93243235,0.98713094,1,0,1,0
+KX458241.1,Autographiviridae,other named host,not marine,Pseudomonas syringae,,database,own family only,own family only,0.93043476,0.9868725,1,0,1,0
+MG201401.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.90450925,0.9832444,2,0,2,0
+JN882298.1,Autographiviridae,other named host,not marine,Escherichia coli; Escherichia sp.,,database,own family only,own family only,0.9170984,0.9863842,2,0,2,0
+KY981272.1,Autographiviridae,other named host,not marine,Curvibacter sp.,,database,own family only,own family only,0.9101124,0.9862909,2,0,2,0
+KT381879.1,Autographiviridae,other named host,not marine,Caulobacter vibrioides,,database,own family only,own family only,0.90600526,0.98562783,2,0,2,0
+MH684921.1,Autographiviridae,other named host,not marine,Sphingomonas paucimobilis,,database,own family only,own family only,0.92982453,0.9902694,2,0,2,0
+KX660669.1,Autographiviridae,other named host,not marine,Aquamicrobium sp. H14; Aquamicrobium sp. H8; Castellaniella sp. H13; Castellaniella sp. H17; Castellaniella sp. H5,,database,own family only,own family only,0.9321608,0.98513013,2,0,2,0
+MF621978.1,Autographiviridae,other named host,not marine,Caulobacter vibrioides CB15,,database,own family only,own family only,0.90581715,0.9868725,2,0,2,0
+KF669656.1,Autographiviridae,other named host,not marine,Acinetobacter nosocomialis,,database,own family only,own family only,0.9208633,0.98775506,0,0,0,0
+KJ473423.1,Autographiviridae,other named host,not marine,Acinetobacter baumannii,,database,own family only,own family only,0.9368421,0.9910714,0,0,0,0
+KC311669.1,Autographiviridae,other named host,not marine,Acinetobacter baumannii,,database,own family only,own family only,0.92771083,0.9908026,0,0,0,0
+HQ186308.1,Autographiviridae,other named host,not marine,Acinetobacter baumannii,,database,own family only,own family only,0.9202898,0.98773503,0,0,0,0
+JX658790.1,Autographiviridae,other named host,not marine,Acinetobacter baumannii,,database,own family only,own family only,0.9202898,0.98773503,0,0,0,0
+AM265639.1,Autographiviridae,other named host,not marine,Pseudomonas aeruginosa PAO1,,database,own family only,own family only,0.9096573,0.9835552,0,0,0,0
+MG845683.1,Autographiviridae,other named host,not marine,Pseudomonas agarici,,database,own family only,own family only,0.92222214,0.9839326,0,0,0,0
+LN610574.1,Autographiviridae,other named host,not marine,Pseudomonas aeruginosa,,database,own family only,own family only,0.93732196,0.9853168,0,0,0,0
+KM067278.1,Autographiviridae,other named host,not marine,Pseudomonas aeruginosa,,database,own family only,own family only,0.93732196,0.9853168,0,0,0,0
+KR054031.1,Autographiviridae,other named host,not marine,Pseudomonas aeruginosa PAO1,,database,own family only,own family only,0.93732196,0.9853168,0,0,0,0
+FR751545.1,Autographiviridae,other named host,not marine,Pantoea agglomerans,,database,own family only,own family only,0.9162791,0.9846508,1,0,1,0
+KM247287.1,Autographiviridae,other named host,not marine,Escherichia coli K-12,,database,own family only,own family only,0.92600894,0.98325723,1,0,1,0
+MK629528.1,Autographiviridae,other named host,not marine,Escherichia coli str. K-12 substr. MG1655,,database,own family only,own family only,0.92600894,0.98325723,1,0,1,0
+KY117485.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.9260274,0.9817628,0,0,0,0
+AB854109.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.92289156,0.9768953,1,4,1,4
+KU310944.1,Autographiviridae,other named host,not marine,Pseudomonas putida,,database,own family only,own family only,0.91794866,0.9828614,0,0,0,0
+KR604693.1,Autographiviridae,other named host,not marine,Pectobacterium atrosepticum,,database,own family only,own family only,0.92084426,0.9803921,0,0,0,0
+KY953156.1,Autographiviridae,other named host,not marine,Pectobacterium atrosepticum,,database,own family only,own family only,0.91966754,0.9839939,0,0,0,0
+LC063634.2,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.91257995,0.97985065,0,0,0,0
+KX278418.2,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.91687655,0.9784226,0,0,0,0
+LC375533.1,Autographiviridae,other named host,not marine,Pectobacterium,,database,own family only,own family only,0.92191434,0.9792285,0,0,0,0
+KT240186.1,Autographiviridae,other named host,not marine,Dickeya fangzhongdai,,database,own family only,own family only,0.91348594,0.9769345,0,0,0,0
+JX290549.1,Autographiviridae,other named host,not marine,Pectobacterium atrosepticum SCRI1043,,database,own family only,own family only,0.9191374,0.98027307,0,0,0,0
+JQ267518.1,Autographiviridae,other named host,not marine,Enterobacter cloacae,,database,own family only,own family only,0.9166666,0.9781954,0,0,0,0
+MK562503.1,Autographiviridae,other named host,not marine,Shigella flexneri,,database,own family only,own family only,0.9151671,0.9806547,0,0,0,0
+KT367886.1,Autographiviridae,other named host,not marine,Klebsiella pneumoniae,,database,own family only,own family only,0.92533326,0.9818457,0,0,0,0
+AB716666.1,Autographiviridae,other named host,not marine,Klebsiella pneumoniae; Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044,,database,own family only,own family only,0.9298701,0.9804364,0,0,0,0
+KF765493.2,Autographiviridae,other named host,not marine,Klebsiella pneumoniae,,database,own family only,own family only,0.92050207,0.97834206,0,0,0,0
+FJ896200.1,Autographiviridae,other named host,marine,Vibrio parahaemolyticus,,database,own family only,own family only,0.9166667,0.9802581,0,0,0,0
+MF754111.1,Autographiviridae,other named host,marine,Vibrio parahaemolyticus,,database,own family only,own family only,0.92098093,0.9816373,0,0,0,0
+MF754112.1,Autographiviridae,other named host,marine,Vibrio parahaemolyticus,,database,own family only,own family only,0.92098093,0.9816373,0,0,0,0
+FR687252.1,Autographiviridae,other named host,not marine,Pantoea agglomerans,,database,own family only,own family only,0.9210526,0.9819413,0,0,0,0
+MK387869.1,Autographiviridae,other named host,unknown,NA,NA,name (db uninformative),own family only,own family only,0.9141274,0.97779477,0,0,0,0
+KF319020.1,Autographiviridae,other named host,not marine,Proteus mirabilis,,database,own family only,own family only,0.92022794,0.98151,0,0,0,0
+KM819694.1,Autographiviridae,other named host,not marine,Proteus mirabilis,,database,own family only,own family only,0.9217877,0.98160917,0,0,0,0
+KY250034.1,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.910628,0.9789947,0,0,0,0
+KJ749827.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.9102244,0.9793662,0,0,0,0
+KY626176.1,Autographiviridae,other named host,marine,Marinomonas mediterranea,,database,own family only,own family only,0.8971428,0.9831288,0,0,0,0
+MF481197.1,Autographiviridae,other named host,marine,Marinomonas sp.,,database,own family only,own family only,0.8974359,0.9831417,0,0,0,0
+KJ502657.1,Autographiviridae,other named host,marine,Vibrio cholerae; Vibrio sp.,,database,own family only,own family only,0.90765166,0.9820627,0,0,0,0
+KY290756.1,Autographiviridae,other named host,marine,Vibrio alginolyticus,,database,own family only,own family only,0.9186351,0.98355746,0,0,0,0
+KF800937.1,Autographiviridae,other named host,marine,Vibrio alginolyticus,,database,own family only,own family only,0.91099477,0.9836066,0,0,0,0
+KF322026.1,Autographiviridae,other named host,marine,Vibrio alginolyticus,,database,own family only,own family only,0.91099477,0.9836066,0,0,0,0
+MG545917.1,Autographiviridae,other named host,marine,Vibrio parahaemolyticus,,database,own family only,own family only,0.9213198,0.98092026,0,8,0,8
+MH113813.1,Autographiviridae,other named host,not marine,Pseudomonas syringae pv. avii,,database,own family only,own family only,0.91725767,0.97834206,0,0,0,0
+MH113814.1,Autographiviridae,other named host,not marine,Pseudomonas syringae pv. avii,,database,own family only,own family only,0.91725767,0.97834206,0,0,0,0
+MH113815.1,Autographiviridae,other named host,not marine,Pseudomonas syringae pv. avii,,database,own family only,own family only,0.91725767,0.97834206,0,0,0,0
+KM819696.1,Autographiviridae,other named host,not marine,Proteus mirabilis,,database,own family only,own family only,0.9015544,0.9828486,5,0,5,0
+KP890822.1,Autographiviridae,other named host,not marine,Proteus mirabilis,,database,own family only,own family only,0.8948787,0.98496234,3,0,3,0
+AY288927.2,Autographiviridae,other named host,not marine,Salmonella enterica subsp. enterica serovar Typhimurium,,database,own family only,own family only,0.89572185,0.98499626,5,0,5,0
+KM366097.1,Autographiviridae,other named host,not marine,Salmonella enterica,,database,own family only,own family only,0.8973684,0.9850635,5,0,5,0
+GU595417.2,Autographiviridae,other named host,not marine,Salmonella enterica subsp. enterica serovar Typhimurium,,database,own family only,own family only,0.89790577,0.9850857,5,0,5,0
+JN986844.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.8965517,0.9850299,3,0,3,0
+KM819695.1,Autographiviridae,other named host,not marine,Proteus mirabilis,,database,own family only,own family only,0.89501303,0.98432827,5,0,5,0
+KM370384.1,Autographiviridae,other named host,not marine,Lelliottia sp. GL2,,database,own family only,own family only,0.9012987,0.9843517,3,0,3,0
+AM084415.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.8931507,0.9841269,5,0,5,0
+AY370674.1,Autographiviridae,other named host,not marine,Escherichia,,database,own family only,own family only,0.89196676,0.98484844,3,0,3,0
+JQ837901.1,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.90298504,0.9835205,1,0,1,0
+MG736918.1,Autographiviridae,other named host,not marine,Erwinia amylovora,,database,own family only,own family only,0.90025574,0.982925,3,0,3,0
+EF160123.1,Autographiviridae,other named host,not marine,Erwinia amylovora,,database,own family only,own family only,0.8987013,0.9828486,3,0,3,0
+KC465900.1,Autographiviridae,other named host,marine,Candidatus Pelagibacter ubique HTCC1062,,database,with Zobellviridae,own family only,0.8395061,0.9737887,1,0,1,0
+KC465901.1,Autographiviridae,other named host,marine,Candidatus Pelagibacter ubique HTCC1062,,database,with Zobellviridae,own family only,0.79384613,0.9684542,1,1,1,1
+MF979559.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,with Zobellviridae,own family only,0.8372093,0.97442037,4,0,4,0
+MG711516.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,with Zobellviridae,own family only,0.8372093,0.97442037,4,0,4,0
+KM199771.1,Autographiviridae,other named host,not marine,Mesorhizobium loti,,database,with Zobellviridae,own family only,0.8350168,0.9711075,4,0,4,0
+JX483873.1,Autographiviridae,other named host,not marine,Rhizobium etli,,database,with Zobellviridae,own family only,0.8594249,0.9754358,4,0,4,0
+HG818824.1,Autographiviridae,other named host,not marine,Citrobacter rodentium,,database,own family only,own family only,0.91647327,0.97858196,0,0,0,0
+HG813241.1,Autographiviridae,other named host,not marine,Cronobacter turicensis,,database,own family only,own family only,0.92389005,0.9792263,0,0,0,0
+EU734172.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.91722596,0.9752186,0,0,0,0
+HG818823.1,Autographiviridae,other named host,not marine,Citrobacter rodentium,,database,own family only,own family only,0.9172414,0.97864497,0,0,0,0
+MT597419.1,Autographiviridae,other named host,not marine,Pseudomonas syringae,,database,own family only,with Zobellviridae,0.8909952,0.97859776,1,0,1,0
+JX173487.1,Autographiviridae,other named host,not marine,Pseudomonas fluorescens,,database,own family only,with Zobellviridae,0.9035294,0.97695166,0,0,0,0
+KP025626.1,Autographiviridae,other named host,not marine,Pseudomonas fluorescens; Pseudomonas putida,,database,own family only,with Zobellviridae,0.9007263,0.9767442,0,0,0,0
+GU583987.1,Autographiviridae,other named host,not marine,Pseudomonas fluorescens,,database,own family only,with Zobellviridae,0.9007263,0.9767442,0,0,0,0
+AB775549.1,Autographiviridae,other named host,not marine,Pseudomonas plecoglossicida,,database,own family only,with Zobellviridae,0.9035294,0.97695166,0,0,0,0
+FR823298.1,Autographiviridae,other named host,not marine,Pseudomonas putida,,database,own family only,with Zobellviridae,0.89620245,0.9779802,0,0,0,0
+KY971611.1,Autographiviridae,other named host,not marine,Pseudomonas sp.,,database,own family only,with Zobellviridae,0.9007263,0.9767442,0,0,0,0
+AF493143.1,Autographiviridae,other named host,not marine,Pseudomonas putida,,database,own family only,with Zobellviridae,0.9023809,0.97839046,1,0,1,0
+KU064779.1,Autographiviridae,other named host,not marine,Pseudomonas syringae pv. actinidiae,,database,own family only,with Zobellviridae,0.90096617,0.97829336,1,0,1,0
+KJ507099.1,Autographiviridae,other named host,not marine,Pseudomonas syringae pv. actinidiae,,database,own family only,with Zobellviridae,0.90096617,0.97829336,1,0,1,0
+HQ641340.1,Autographiviridae,other named host,marine,Vibrio cholerae,,database,own family only,own family only,0.88664985,0.97817904,1,0,1,0
+DQ029335.1,Autographiviridae,other named host,marine,Vibrio,,database,own family only,own family only,0.8902439,0.97839046,1,0,1,0
+FJ409640.1,Autographiviridae,other named host,marine,Vibrio cholerae O1,,database,own family only,own family only,0.88491046,0.9742032,1,0,1,0
+KR153873.1,Autographiviridae,other named host,not marine,Delftia sp. 670,,database,own family only,own family only,0.87305695,0.9780635,0,0,0,0
+MF893341.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.8746355,0.9775715,4,0,4,0
+KP343639.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.84463274,0.9756283,6,0,6,0
+AB597179.1,Autographiviridae,other named host,not marine,Ralstonia solanacearum,,database,own family only,own family only,0.8746355,0.9775715,4,0,4,0
+KT321314.1,Autographiviridae,other named host,not marine,Klebsiella aerogenes,,database,own family only,own family only,0.9259259,0.98230714,0,0,0,0
+HM480846.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.9312976,0.9827705,0,0,0,0
+EU734173.1,Autographiviridae,other named host,not marine,Klebsiella; Klebsiella sp. 390,,database,own family only,own family only,0.93296087,0.98292345,0,0,0,0
+KR149291.1,Autographiviridae,other named host,not marine,Klebsiella pneumoniae,,database,own family only,own family only,0.9288389,0.9796609,0,0,0,0
+MH807815.1,Autographiviridae,other named host,not marine,Dickeya solani,,database,own family only,own family only,0.9220489,0.98274624,0,0,0,0
+MH807813.1,Autographiviridae,other named host,not marine,Dickeya solani,,database,own family only,own family only,0.91897655,0.9805755,0,0,0,0
+MH059632.2,Autographiviridae,other named host,not marine,Dickeya solani,,database,own family only,own family only,0.91880333,0.98056155,0,0,0,0
+MH059639.1,Autographiviridae,other named host,not marine,Dickeya solani,,database,own family only,own family only,0.9344569,0.981732,0,0,0,0
+MH460459.1,Autographiviridae,other named host,not marine,Dickeya chrysanthemi; Dickeya dadantii subsp. dieffenbachiae; Dickeya solani MK10; Musicola paradisiaca,,database,own family only,own family only,0.9211538,0.9836512,4,0,4,0
+HQ728265.1,Autographiviridae,other named host,not marine,Erwinia amylovora,,database,own family only,own family only,0.92592585,0.97866476,0,0,0,0
+LT961845.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica (type O:3),,database,own family only,own family only,0.92246515,0.9810659,0,0,0,0
+LT962379.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica (type O:3),,database,own family only,own family only,0.9252873,0.98131484,0,0,0,0
+LT962475.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica (type O:3),,database,own family only,own family only,0.9252873,0.98131484,0,0,0,0
+AM183667.1,Autographiviridae,other named host,not marine,Yersinia pestis,,database,own family only,own family only,0.92323226,0.9776848,0,0,0,0
+GQ468526.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.93418646,0.98367345,0,0,0,0
+EU734171.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.92947555,0.981769,0,0,0,0
+KM253764.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica,,database,own family only,own family only,0.92514396,0.98019123,0,0,0,0
+KP791805.1,Autographiviridae,other named host,not marine,Enterobacter cloacae,,database,own family only,own family only,0.9204771,0.9811452,0,0,0,0
+KP313531.1,Autographiviridae,other named host,not marine,Citrobacter freundii,,database,own family only,own family only,0.9299242,0.983471,0,0,0,0
+KT852574.1,Autographiviridae,other named host,not marine,Yersinia enterocolitica,,database,own family only,own family only,0.9339449,0.9836512,0,0,0,0
+MH059637.1,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.926499,0.9801234,0,0,0,0
+MF979561.1,Autographiviridae,other named host,not marine,Pectobacterium sp.,,database,own family only,own family only,0.93071157,0.9835391,0,0,0,0
+MF166859.1,Autographiviridae,other named host,not marine,Pasteurella multocida,,database,own family only,own family only,0.90841585,0.9819277,0,0,0,0
+MF034659.1,Autographiviridae,other named host,not marine,Pasteurella multocida,,database,own family only,own family only,0.90841585,0.9819277,0,0,0,0
+KX078568.1,Autographiviridae,other named host,not marine,Morganella,,database,own family only,own family only,0.92194086,0.98283255,0,0,0,0
+EU652770.3,Autographiviridae,other named host,not marine,Morganella morganii,,database,own family only,own family only,0.9147122,0.98068666,0,0,0,0
+JX872508.1,Autographiviridae,other named host,not marine,Stenotrophomonas maltophilia,,database,own family only,own family only,0.9288461,0.9833795,0,0,0,0
+EU734174.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.9272727,0.9816824,0,0,0,0
+KM242061.1,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.9253731,0.98156995,0,0,0,0
+MH370477.2,Autographiviridae,other named host,not marine,Escherichia coli,,database,own family only,own family only,0.93198526,0.9836512,0,0,0,0
+LC216347.1,Autographiviridae,other named host,not marine,Pectobacterium,,database,own family only,own family only,0.9277777,0.9816076,0,0,0,0
+KY250035.2,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.9325842,0.9821306,0,0,0,0
+KY124276.3,Autographiviridae,other named host,not marine,Pectobacterium carotovorum subsp. carotovorum,,database,own family only,own family only,0.9325842,0.9821306,0,0,0,0
+AP013546.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.90491796,0.9510328,0,68,0,68
+AP013547.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8709676,0.97740585,0,0,0,0
+AP013548.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8956521,0.97458297,0,4,0,4
+AP013540.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.83081573,0.97077405,1,0,1,0
+AP013542.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.8285714,0.972,1,0,1,0
+AP013541.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.84863526,0.9711838,5,0,5,0
+AP013545.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.8419689,0.97322834,4,0,4,0
+KT997876.1,Autographiviridae,no identifiable host,marine,root,Marine sediment,name (db uninformative),with Zobellviridae,own family only,0.85357136,0.9788789,4,0,4,0
+AP013543.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.84131736,0.9740158,1,0,1,0
+KT997847.1,Autographiviridae,no identifiable host,marine,root,Marine sediment,name (db uninformative),with Zobellviridae,own family only,0.8396226,0.9785373,1,0,1,0
+KJ183191.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.8703703,0.96610165,0,0,0,0
+AP013544.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.8344594,0.97646105,4,0,4,0
+AP013549.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.86899555,0.9674185,0,0,0,0
+GU943031.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,own family only,0.8658536,0.9807186,0,0,0,0
+GU943065.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8630137,0.9743589,0,10,0,10
+GU943068.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8582996,0.9654605,0,11,0,11
+AP013539.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8757225,0.9566612,0,10,0,10
+AP013538.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.887139,0.94632345,0,13,0,13
+GU943054.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8485915,0.962406,0,46,0,46
+GU943073.1,Autographiviridae,no identifiable host,marine,root,Marine,name (db uninformative),with Zobellviridae,with Kyanoviridae,0.8721311,0.962963,0,23,0,23
+MF431616.1,Zobellviridae,other named host,marine,Lentibacter sp.,,database,own family only,own family only,0.36318406,0.9576763,14,0,14,0
+JQ809650.1,Zobellviridae,other named host,marine,Celeribacter marinus,,database,own family only,own family only,0.15243901,0.9614417,21,0,21,0
+MF431617.1,Zobellviridae,other named host,marine,Lentibacter sp.,,database,own family only,own family only,0.11585365,0.9659468,22,0,21,0
+AF189021.1,Zobellviridae,other named host,marine,Roseobacter,,database,own family only,own family only,0.11585365,0.9665551,22,0,21,0
+KC751414.1,Zobellviridae,other named host,marine,Pseudoalteromonas marina,,database,own family only,own family only,0.18787879,0.9802469,23,0,22,0
+KF302037.1,Zobellviridae,other named host,marine,Pseudoalteromonas sp.,,database,own family only,own family only,0.18787879,0.98013246,23,0,22,0
+DQ163915.1,Zobellviridae,other named host,not marine,Pseudomonas aeruginosa,,database,own family only,own family only,0.5664062,0.96700704,25,0,25,0
+JQ446452.1,Zobellviridae,other named host,marine,Salinivibrio costicola,,database,own family only,own family only,0.5258216,0.9814366,25,0,25,0
+KP774835.2,Zobellviridae,other named host,not marine,Citrobacter sp. TM1552,,database,own family only,own family only,0.5258216,0.9782971,22,0,22,0
+HQ641345.1,Zobellviridae,other named host,marine,Vibrio cholerae,,database,own family only,own family only,0.78102183,0.9694971,13,0,13,0
+AY095314.2,Zobellviridae,other named host,marine,Vibrio parahaemolyticus,,database,own family only,own family only,0.7711443,0.97248495,10,0,10,0
+KU686210.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9766082,0.54657745,0,1202,0,1202
+KP211958.1,Kyanoviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL2A,,database,own family only,own family only,0.9772283,0.54657745,0,1162,0,1162
+GU071096.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8012,,database,own family only,own family only,0.97626287,0.5258945,0,1461,0,1461
+KJ019028.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.97965115,0.48261073,0,1599,0,1599
+HQ316583.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8018,,database,own family only,own family only,0.9788775,0.48261073,0,1545,0,1545
+HQ337021.1,Kyanoviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL2A,,database,own family only,own family only,0.9772727,0.1200814,0,1295,0,1293
+AY940168.2,Kyanoviridae,cyanobacterial,marine,Prochlorococcus; Prochlorococcus marinus str. NATL2A,,database,own family only,own family only,0.97752804,0.1200814,0,1371,0,1369
+JN371769.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.9765886,0.23343848,0,1259,0,1259
+HQ634175.1,Kyanoviridae,cyanobacterial,marine,root,Marine,name (db uninformative),own family only,own family only,0.9772875,0.23343848,0,1460,0,1460
+GU071103.1,Kyanoviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL1A,,database,own family only,own family only,0.97746295,0.51173466,0,1461,0,1461
+MH512890.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.978125,0.39483392,0,1504,0,1504
+GU071097.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8012,,database,own family only,own family only,0.979179,0.39483392,0,1645,0,1645
+JN371768.1,Kyanoviridae,cyanobacterial,unknown,NA,NA,name (db uninformative),own family only,own family only,0.9808234,0.44760546,0,1651,0,1651
+KJ019071.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9798619,0.27070063,0,1611,0,1611
+KJ019040.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.98180777,0.021634614,0,1678,0,1677
+KJ019133.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9802482,0.021634614,0,1678,0,1677
+KF156340.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.97930217,0.4035264,0,1592,0,1592
+HQ634178.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9802594,0.35688865,0,1717,0,1717
+GU071108.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.97957987,0.1701389,0,1675,0,1675
+KX349310.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9792162,0.16734692,0,1653,0,1652
+KX349313.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9775414,0.16734692,0,1601,0,1600
+KU594605.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.98022604,0.24077134,0,1669,0,1669
+KX349289.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.97890294,0.24077134,0,1665,0,1665
+DQ149023.2,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8012,,database,own family only,own family only,0.97964066,0.45393792,0,1666,0,1666
+KY945241.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.98013616,0.13649678,0,1748,0,1748
+MH107246.1,Kyanoviridae,cyanobacterial,marine,Parasynechococcus marenigrum WH 8102,,database,own family only,own family only,0.9776643,0.13649678,0,1492,0,1492
+GU071106.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8109,,database,own family only,own family only,0.97847474,0.3960703,0,1606,0,1606
+GU071094.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 6501,,database,own family only,own family only,0.98040307,0.31682146,0,1840,0,1840
+MH920639.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.97786206,0.15843374,0,1637,0,1637
+HQ634189.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.979556,0.15843374,0,1728,0,1728
+KU686207.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9798154,0.42945957,0,1739,0,1739
+HQ317292.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.98080176,0.43354276,0,1782,0,1781
+HQ317383.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9794962,0.43354276,0,1779,0,1778
+GU071105.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.96554047,0.100481756,0,1011,0,1010
+KX349294.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.96640307,0.100481756,0,1031,0,1030
+KF156338.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.96995425,0.36988738,0,1029,0,1028
+KJ019089.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9700326,0.12911902,0,1080,0,1078
+KU686201.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9692308,0.12911902,0,1052,0,1050
+KJ019054.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.97026503,0.13611859,0,1133,0,1130
+KJ019082.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9686434,0.13611859,0,1038,0,1035
+KU686199.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9651639,0.25433525,0,1016,0,1010
+HQ634177.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.96581763,0.25433525,0,1011,0,1005
+KU686211.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9693538,0.2177264,0,1030,0,1028
+FM207411.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9697766,0.2177264,0,1004,0,1001
+KU594606.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.96473026,0.366283,0,938,0,936
+AJ630128.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9576763,0.366283,0,704,0,704
+KU686212.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.9678217,0.39649358,0,603,0,603
+KJ019091.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.9725818,0.09428129,0,607,0,607
+KJ019058.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.9717713,0.06441947,0,652,0,652
+KJ019052.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.9719691,0.06441947,0,663,0,663
+KU686206.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp.,,database,own family only,own family only,0.97250855,0.24948311,0,837,0,837
+MH629685.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 7803,,database,own family only,own family only,0.9722013,0.24948311,0,791,0,791
+MF351863.1,Kyanoviridae,cyanobacterial,marine,Synechococcus,,database,own family only,own family only,0.97397524,0.290146,0,905,0,905
+GU071095.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8017,,database,own family only,own family only,0.97392434,0.290146,0,889,0,889
+KM359505.1,Kyanoviridae,cyanobacterial,marine,Prochlorococcus sp.,,database,own family only,own family only,0.968652,0.47773767,0,576,0,576
+GU071098.1,Kyanoviridae,cyanobacterial,marine,Synechococcus sp. WH 8109,,database,own family only,own family only,0.9720865,0.45485908,0,638,0,638
+AY939844.2,Kyanoviridae,cyanobacterial,marine,Prochlorococcus marinus str. NATL1A,,database,own family only,own family only,0.9653795,0.45485908,0,663,0,663

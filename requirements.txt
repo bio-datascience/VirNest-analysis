@@ -1,0 +1,40 @@
+# Python dependencies. Two distinct jobs, one interpreter.
+#
+#   make setup          # creates .venv and installs this file
+#
+# 1. The simulation scoring and plotting scripts (src/simulation/*.py) import
+#    matplotlib, numpy, pandas, scipy and scikit-learn. Deliberately not conda:
+#    nothing downstream imports graph-tool, which belongs to the vOTU-inference
+#    pipeline (pipeline/, Colab). Verified by scanning every import under src/.
+#
+# 2. c-lasso is NOT imported by any script here. It is the solver behind the R
+#    package trac, which reaches Python through reticulate -- so `make prediction`
+#    is a Python job as much as an R one. That interpreter is NOT this venv: the
+#    Makefile points RETICULATE_PYTHON at the prediction environment that
+#    `make setup` builds from env/prediction_python_osx-arm64.txt (or
+#    env/prediction_python.yml elsewhere), an exact export of the Python 3.8.19
+#    environment that produced the published AUCs. c-lasso stays in this file
+#    only as a fallback for machines without conda.
+#
+# Versions are those of the interpreters that produced the published numbers.
+# Under this venv (Python 3.10.10, pip numpy 1.24.3) trac reproduces the published
+# AUCs exactly but sparse log-contrast does not: four AUCs move by 0.002-0.006,
+# because the numerical libraries round differently and the sparse solver keeps or
+# drops a near-zero coefficient in a few splits. Hence the separate prediction
+# environment, which reproduces them bit for bit (verified 2026-10-25). pip
+# installs this set without trouble, whereas the same combination is NOT
+# co-installable via conda on osx-arm64 -- the matplotlib build needs a newer
+# libcxx than any python 3.10.10 build provides.
+#
+# The R side is pinned separately in renv.lock (renv::restore()), which records
+# pROC 1.18.5 and the viettr/trac fork with its commit SHA.
+
+matplotlib==3.10.9
+pyarrow==14.0.2      # reads the contig-length tables (.parquet) behind Fig. S4
+numpy==1.24.3
+pandas==2.3.3
+scipy==1.10.1
+scikit-learn==1.7.2
+
+# solver for trac, reached via reticulate -- see note 2 above
+c-lasso==1.0.11

@@ -1,0 +1,65 @@
+{
+  "tool": "VirNest",
+  "contigs_file": "contigs_5000.fasta",
+  "references": "none",
+  "multigraph": false,
+  "threshold": 0.8,
+  "random_seed": 42,
+  "shared_fit_unchanged": true,
+  "n_proteins": 109980,
+  "n_mmseqs2_hits": 1911097,
+  "n_filtered_hits": 1579882,
+  "steps": [
+    {
+      "step": "prodigal",
+      "wall_s": 336.96,
+      "peak_rss_gb": 0.467,
+      "shared": true
+    },
+    {
+      "step": "mmseqs2",
+      "wall_s": 255.31,
+      "peak_rss_gb": 1.797,
+      "shared": true
+    },
+    {
+      "step": "protein_mapping",
+      "wall_s": 1.22,
+      "peak_rss_gb": 0.446,
+      "shared": true
+    },
+    {
+      "step": "protein_nsbm_fit",
+      "wall_s": 523.22,
+      "peak_rss_gb": 2.844,
+      "shared": true
+    },
+    {
+      "step": "protein_trees",
+      "wall_s": 11.49,
+      "peak_rss_gb": 2.844,
+      "shared": false
+    },
+    {
+      "step": "presence_absence",
+      "wall_s": 7.47,
+      "peak_rss_gb": 2.634,
+      "shared": false
+    },
+    {
+      "step": "distance",
+      "wall_s": 31.59,
+      "peak_rss_gb": 2.667,
+      "shared": false
+    },
+    {
+      "step": "votu",
+      "wall_s": 245.93,
+      "peak_rss_gb": 3.211,
+      "shared": false
+    }
+  ],
+  "contigs": 5000,
+  "cpu_model": "AMD EPYC 7B12",
+  "session_started_utc": "2026-10-22T15:09:14+00:00"
+}

@@ -1,0 +1,7 @@
+"panel","type","start","end","n","first","last","votu_first","votu_last","colour","label"
+"ibd_virnest","manual",7,16,10,277,286,"vOTU_lev0_5","vOTU_lev0_6","#2C5AA0","clade V1"
+"ibd_virnestmg","manual",32,68,37,162,198,"vOTU_lev0_371","vOTU_lev0_340","#2E7D32","clade M1"
+"ibd_vcontact3","manual",11,52,42,79,120,"novel_genus_25_of_Gokushovirinae","novel_genus_0_of_novel_subfamily_0_of_novel_family_2_of_Petitvirales","#E08214","Petitvirales"
+"crc_virnest","manual",14,23,10,258,267,"vOTU_lev0_384","vOTU_lev0_376","#2C5AA0","clade V2"
+"crc_virnestmg","manual",86,101,16,189,204,"vOTU_lev0_821","vOTU_lev0_825","#2E7D32","clade M2"
+"crc_vcontact3","manual",442,478,37,1,37,"novel_genus_9_of_Boorivirinae","novel_genus_0_of_novel_subfamily_1_of_novel_family_2_of_Crassvirales","#E08214","Crassvirales"

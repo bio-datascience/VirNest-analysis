@@ -1,0 +1,26 @@
+{
+  "tool": "vcontact2",
+  "contigs_file": "contigs_10000.fasta",
+  "references": "none",
+  "steps": [
+    {
+      "step": "prodigal",
+      "wall_s": 650.1,
+      "peak_rss_gb": 0.048
+    },
+    {
+      "step": "gene2genome",
+      "wall_s": 2.05,
+      "peak_rss_gb": 0.071
+    },
+    {
+      "step": "vcontact2",
+      "wall_s": 795.84,
+      "peak_rss_gb": 3.166
+    }
+  ],
+  "n_proteins": 220444,
+  "contigs": 10000,
+  "cpu_model": "AMD EPYC 7B12",
+  "session_started_utc": "2026-10-22T15:09:14+00:00"
+}

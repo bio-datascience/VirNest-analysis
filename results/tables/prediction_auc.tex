@@ -1,0 +1,18 @@
+\begin{table}[!ht]
+  \centering\small
+  \caption{Out-of-sample classification performance. Mean area under the ROC curve over 50 random two-thirds/one-third splits, $\pm$ one standard error over those 50 repetitions. SLC is the sparse log-contrast model over the inferred vOTUs; trac aggregates the same vOTUs along the estimated hierarchy. vConTACT2 returns a single flat partition and exports no hierarchy, so no trac model is defined for it. vOTUs were filtered to those present in at least 5\% of samples in each cohort. Bold marks the best value in each cohort.}
+  \label{tab:prediction_auc}
+  \begin{tabular}{llrr}
+    \toprule
+    Method & Model & IBD & CRC \\
+    \midrule
+    VirNest & SLC & 0.707 $\pm$ 0.010 & 0.526 $\pm$ 0.013 \\
+     & trac & 0.722 $\pm$ 0.011 & 0.490 $\pm$ 0.012 \\
+    VirNest-MG & SLC & 0.750 $\pm$ 0.010 & 0.567 $\pm$ 0.020 \\
+     & trac & \textbf{0.755 $\pm$ 0.010} & \textbf{0.683 $\pm$ 0.016} \\
+    vConTACT2 & SLC & 0.649 $\pm$ 0.011 & 0.502 $\pm$ 0.015 \\
+    vConTACT3 & SLC & 0.632 $\pm$ 0.012 & 0.617 $\pm$ 0.012 \\
+     & trac & 0.656 $\pm$ 0.012 & 0.663 $\pm$ 0.019 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

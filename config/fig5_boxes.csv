@@ -1,0 +1,7 @@
+panel,first,last,colour,label
+ibd_virnest,277,286,#2C5AA0,clade V1
+ibd_virnestmg,162,198,#2E7D32,clade M1
+ibd_vcontact3,79,120,#E08214,Petitvirales
+crc_virnest,258,267,#2C5AA0,clade V2
+crc_virnestmg,189,204,#2E7D32,clade M2
+crc_vcontact3,1,37,#E08214,Crassvirales

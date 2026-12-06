@@ -1,0 +1,3 @@
+{"step": "prodigal", "wall_s": 347.32, "peak_rss_gb": 0.046, "tool": "vcontact2", "exit_code": 0, "finished_utc": "2026-10-22T16:10:22+00:00"}
+{"step": "gene2genome", "wall_s": 1.52, "peak_rss_gb": 0.054, "tool": "vcontact2", "exit_code": 0, "finished_utc": "2026-10-22T16:10:23+00:00"}
+{"step": "vcontact2", "wall_s": 334.22, "peak_rss_gb": 1.992, "tool": "vcontact2", "exit_code": 0, "finished_utc": "2026-10-22T16:15:58+00:00"}

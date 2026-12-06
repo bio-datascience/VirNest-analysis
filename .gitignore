@@ -1,0 +1,67 @@
+# Inputs, outputs & downstream data: pulled from Zenodo / regenerated, never committed
+data/**
+!data/README.md
+!data/**/
+!data/**/README.md
+!data/MANIFEST.tsv
+
+# Generated analysis tables + transient plots now live under data/downstream and
+# are already covered by the data/** rule above; curated figures under
+# results/figures ARE committed. Regenerated figures overwrite the committed ones.
+# result CSVs that sit next to code (e.g. vConTACT2 comparison outputs) are data, not code
+pipeline/**/*.csv
+
+# vConTACT3 exploratory scratch (code integrated into src/ + pipeline/; outputs regenerable)
+notebooks/exploratory_vcontact3/
+
+# staging output of tools/stage_data.py
+data_staging/
+
+# runtime artifacts
+*.log
+*.rds
+*.nwk
+
+# transient
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory
+.RData
+renv/library/
+
+# Sphinx docs build output
+docs/_build/
+
+# --- Inputs needed to reproduce the downstream analyses (small, ~7 MB) ---
+# Everything from the estimated vOTUs onward (prediction, differential abundance,
+# figures, tables) runs from these alone. The large upstream artefacts -- read sets,
+# contig FASTAs, protein networks -- stay out and are pinned by checksum in
+# camisim/outputs/README.md.
+!data/input/*/abundance_contigs.tsv
+!data/input/*/abundance_contigs.tsv.gz
+!data/input/*/metadata.csv
+!data/input/*/metadata.xlsx
+!data/input/ibd/ibd_contigs.nucl.parquet
+!data/input/simulation/camisim600_contigs.nucl.parquet
+!data/input/simulation/fullgenome/vcontact2_network/protein_mapping.csv.gz
+!data/input/*/vcontact2_network/genome_by_genome_overview.csv
+!data/votus/*/vcontact2_pronet_reuse_full/*/vOTU/hierarchy/vOTU_DF_treshold_*.csv.gz
+!data/votus/*/vcontact2_pronet_reuse_full/*/vOTU/virus_tree/vOTU_Tree_treshold_*.nwk
+!data/votus/*/vcontact3/vOTU_DF_vcontact3_*.csv.gz
+!data/votus/*/vcontact3/vOTU_Tree_vcontact3_*.nwk
+!data/votus/*/vcontact3/final_assignments.csv
+
+# Editor/session backups -- never committed
+*.bak
+*.bak_*
+Rplots.pdf
+
+# project venv created by `make setup` (pinned in requirements.txt)
+.venv/
+# prediction environment created by `make setup` (env/prediction_python*.{txt,yml})
+.conda-prediction/
+
+# scratch written by VirNest 0.1.0 into the working directory
+temporary_store/

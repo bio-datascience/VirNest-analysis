@@ -1,0 +1,66 @@
+# ViroProfiler parameters used to assemble and annotate the contigs of this cohort (Methods).
+# Server-specific database paths are replaced by <...> placeholders; all other values are as run.
+outdir: "output"
+reads_type: "raw"
+
+# =============================  Database  ====================================
+db: "<viroprofiler_db_dir>"
+
+# =============================  Optional steps switch  =======================================
+use_kraken2: false
+use_iphop: true
+use_eggnog: false
+use_abricate: false
+use_dram: true
+use_phamb: false
+use_decontam: true
+use_abundance: true
+
+# =============================  Optional steps parameters  =======================================
+# kraken2 + bracken
+kraken2_db: "viral"
+kraken2_clean: true
+save_output_fastqs : false
+save_reads_assignment : false
+
+# Decontamination
+decontam_min_similarity: 0.95
+#contamref_idx: "<bbmap_hg19_index>"
+#contamref_idx: "<bbmap_mouse_index>"
+contamref_idx: "<bbmap_hg19_index>"
+
+# =============================  Contig library  ==============================
+assembler: "spades"
+assemblies: "contigs"  # [contigs, scaffolds]
+contig_minlen: 5000
+contig_cluster_min_similarity: 95
+contig_cluster_min_coverage: 85
+
+# =============================   Gene library   ==============================
+prot_cluster_min_similarity: 0.7    # Minimum similarity of protein AA seqs in the same cluster
+prot_cluster_min_coverage: 0.9    # Minimum similarity of protein AA seqs in the same cluster
+gene_cluster_min_similarity: 0.9    # Minimum similarity of gene DNA seqs in the same cluster
+gene_cluster_min_coverage: 0.9   # Minimum similarity of gene DNA seqs in the same cluster
+
+# =============================  Binning  =====================================
+binning: false # "phamb", "vrhyme" or false
+binning_minlen_contig: 5000
+binning_minlen_bin: 5000
+dvf_qvalue: 0.1
+dvf_maxlen: 1000000
+
+
+# =============================  Viral detection  =============================
+virsorter2_groups: "dsDNAphage,NCLDV,RNA,ssDNA,lavidaviridae"
+#virsorter2_groups: "dsDNAphage"
+
+
+# =============================  Taxonomy  ====================================
+contig_minlen_vcontact2: 5000
+pc_inflation: 1.5
+vc_inflation: 1.5
+taxa_db_source: "NCBI"
+
+
+# =============================  Replication cycle  ===========================
+replicyc: "bacphlip"    # "replidec" or "bacphlip"

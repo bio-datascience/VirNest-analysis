@@ -1,0 +1,182 @@
+/usr/local/envs/virnest/lib/python3.10/site-packages/unifrac/__init__.py:9: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Largest connected component nodes:  100804
+Average nodes of the components:  15.925
+Number of components:  34000
+Number of components with greater than 60 nodes:  1253  with a total of 282262 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 1/13: 0.2
+Largest connected component nodes:  42
+Average nodes of the components:  3.565
+Number of components:  937
+Number of components with greater than 0 nodes:  937  with a total of 3340 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 2/13: 0.25
+Largest connected component nodes:  42
+Average nodes of the components:  3.796
+Number of components:  1029
+Number of components with greater than 0 nodes:  1029  with a total of 3906 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 3/13: 0.3
+Largest connected component nodes:  42
+Average nodes of the components:  3.913
+Number of components:  1155
+Number of components with greater than 0 nodes:  1155  with a total of 4520 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 4/13: 0.35
+Largest connected component nodes:  42
+Average nodes of the components:  4.05
+Number of components:  1271
+Number of components with greater than 0 nodes:  1271  with a total of 5148 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 5/13: 0.4
+Largest connected component nodes:  42
+Average nodes of the components:  4.26
+Number of components:  1304
+Number of components with greater than 0 nodes:  1304  with a total of 5555 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 6/13: 0.45
+Largest connected component nodes:  71
+Average nodes of the components:  4.554
+Number of components:  1359
+Number of components with greater than 0 nodes:  1359  with a total of 6189 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 7/13: 0.5
+Largest connected component nodes:  75
+Average nodes of the components:  4.867
+Number of components:  1328
+Number of components with greater than 0 nodes:  1328  with a total of 6463 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 8/13: 0.55
+Largest connected component nodes:  78
+Average nodes of the components:  5.674
+Number of components:  1269
+Number of components with greater than 0 nodes:  1269  with a total of 7200 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 9/13: 0.6
+Largest connected component nodes:  85
+Average nodes of the components:  6.503
+Number of components:  1160
+Number of components with greater than 0 nodes:  1160  with a total of 7544 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 10/13: 0.65
+Largest connected component nodes:  99
+Average nodes of the components:  7.82
+Number of components:  1015
+Number of components with greater than 0 nodes:  1015  with a total of 7937 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 11/13: 0.7
+Largest connected component nodes:  2044
+Average nodes of the components:  12.209
+Number of components:  684
+Number of components with greater than 0 nodes:  684  with a total of 8351 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 12/13: 0.75
+Largest connected component nodes:  4252
+Average nodes of the components:  19.465
+Number of components:  441
+Number of components with greater than 0 nodes:  441  with a total of 8584 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 13/13: 0.8
+Largest connected component nodes:  7241
+Average nodes of the components:  40.995
+Number of components:  215
+Number of components with greater than 0 nodes:  215  with a total of 8814 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 1/13: 0.2
+Largest connected component nodes:  42
+Average nodes of the components:  3.507
+Number of components:  920
+Number of components with greater than 0 nodes:  920  with a total of 3226 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 2/13: 0.25
+Largest connected component nodes:  42
+Average nodes of the components:  3.697
+Number of components:  1022
+Number of components with greater than 0 nodes:  1022  with a total of 3778 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 3/13: 0.3
+Largest connected component nodes:  42
+Average nodes of the components:  3.851
+Number of components:  1141
+Number of components with greater than 0 nodes:  1141  with a total of 4394 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 4/13: 0.35
+Largest connected component nodes:  42
+Average nodes of the components:  3.988
+Number of components:  1263
+Number of components with greater than 0 nodes:  1263  with a total of 5037 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 5/13: 0.4
+Largest connected component nodes:  42
+Average nodes of the components:  4.187
+Number of components:  1297
+Number of components with greater than 0 nodes:  1297  with a total of 5431 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 6/13: 0.45
+Largest connected component nodes:  61
+Average nodes of the components:  4.473
+Number of components:  1350
+Number of components with greater than 0 nodes:  1350  with a total of 6039 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 7/13: 0.5
+Largest connected component nodes:  75
+Average nodes of the components:  4.707
+Number of components:  1333
+Number of components with greater than 0 nodes:  1333  with a total of 6275 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 8/13: 0.55
+Largest connected component nodes:  75
+Average nodes of the components:  5.306
+Number of components:  1316
+Number of components with greater than 0 nodes:  1316  with a total of 6983 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 9/13: 0.6
+Largest connected component nodes:  75
+Average nodes of the components:  5.926
+Number of components:  1237
+Number of components with greater than 0 nodes:  1237  with a total of 7330 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 10/13: 0.65
+Largest connected component nodes:  87
+Average nodes of the components:  7.044
+Number of components:  1099
+Number of components with greater than 0 nodes:  1099  with a total of 7741 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 11/13: 0.7
+Largest connected component nodes:  100
+Average nodes of the components:  9.11
+Number of components:  894
+Number of components with greater than 0 nodes:  894  with a total of 8144 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 12/13: 0.75
+Largest connected component nodes:  132
+Average nodes of the components:  12.45
+Number of components:  678
+Number of components with greater than 0 nodes:  678  with a total of 8441 nodes
+
+ ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Processing vOTU threshold 13/13: 0.8
+Largest connected component nodes:  610
+Average nodes of the components:  20.228
+Number of components:  430
+Number of components with greater than 0 nodes:  430  with a total of 8698 nodes
+
+{
+ "protein_step_seconds": 2766,
+ "PYTHONHASHSEED": "0",
+ "protein_clusters": {
+  "components": 1253,
+  "clusters_true": 13681,
+  "distinct_labels_after_concat": 5460
+ },
+ "buggy": {
+  "presence_absence_clusters": 5460,
+  "contigs": 9077,
+  "seconds": 1003
+ },
+ "fixed": {
+  "presence_absence_clusters": 13681,
+  "contigs": 9077,
+  "seconds": 1931
+ }
+}

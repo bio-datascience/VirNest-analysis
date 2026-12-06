@@ -1,0 +1,4 @@
+stage	contigs	genomes	genera	contigs_per_genome_min	contigs_per_genome_median	contigs_per_genome_max
+gsa_all	168250	607	200	8	212	1837
+ge_5kb	11500	602	200	3	15	78
+matched	6850	602	200	1	9	53

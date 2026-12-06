@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  # Fast, dependency-light gate: every R and Python source file must parse /
+  # compile. Catches syntax + broken-source regressions with no data or heavy
+  # packages needed.
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.2'
+      - name: R parse-check all scripts
+        run: |
+          Rscript -e 'fs <- list.files("src", pattern="\\.R$", recursive=TRUE, full.names=TRUE);
+            bad <- FALSE;
+            for (f in fs) { r <- tryCatch({ parse(f); "ok" }, error=function(e) conditionMessage(e));
+              if (r != "ok") { cat("PARSE FAIL", f, ":", r, "\n"); bad <- TRUE } };
+            if (bad) quit(status=1) else cat("all", length(fs), "R files parse OK\n")'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Python compile-check
+        run: python -m compileall -q src
+
+  # Behaviour test: the DA/prediction harness refactor produces output identical
+  # to a direct stat call, on a synthetic fixture (no Zenodo data required).
+  refactor-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.2'
+      # Restore the exact package versions of renv.lock (the ones the analysis was
+      # verified with). Resolving the newest versions instead failed with
+      # "dependency conflict" on every run since September 2026.
+      - uses: r-lib/actions/setup-renv@v2
+      - name: Refactor equivalence test
+        env:
+          VIRNEST_ROOT: ${{ github.workspace }}
+        run: Rscript tests/test_refactor_equivalence.R

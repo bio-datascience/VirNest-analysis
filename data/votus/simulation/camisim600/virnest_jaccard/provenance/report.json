@@ -1,0 +1,19 @@
+{
+ "protein_step_seconds": 2766,
+ "PYTHONHASHSEED": "0",
+ "protein_clusters": {
+  "components": 1253,
+  "clusters_true": 13681,
+  "distinct_labels_after_concat": 5460
+ },
+ "buggy": {
+  "presence_absence_clusters": 5460,
+  "contigs": 9077,
+  "seconds": 1003
+ },
+ "fixed": {
+  "presence_absence_clusters": 13681,
+  "contigs": 9077,
+  "seconds": 1931
+ }
+}

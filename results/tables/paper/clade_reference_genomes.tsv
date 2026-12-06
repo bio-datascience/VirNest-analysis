@@ -1,0 +1,15 @@
+panel	node	members	reference_genomes	family	n
+ibd_virnest	vOTU_lev6_0	114	0	none	0
+ibd_virnestmg	vOTU_lev3_50	565	12	Microviridae	11
+ibd_virnestmg	vOTU_lev3_50	565	12	unassigned	1
+crc_virnest	vOTU_lev3_8	557	461	Myoviridae	41
+crc_virnest	vOTU_lev3_8	557	461	Podoviridae	14
+crc_virnest	vOTU_lev3_8	557	461	Siphoviridae	404
+crc_virnest	vOTU_lev3_8	557	461	unassigned	2
+crc_virnestmg	vOTU_lev4_3	355	208	Bicaudaviridae	1
+crc_virnestmg	vOTU_lev4_3	355	208	Corticoviridae	2
+crc_virnestmg	vOTU_lev4_3	355	208	Inoviridae	2
+crc_virnestmg	vOTU_lev4_3	355	208	Myoviridae	102
+crc_virnestmg	vOTU_lev4_3	355	208	Podoviridae	22
+crc_virnestmg	vOTU_lev4_3	355	208	Siphoviridae	77
+crc_virnestmg	vOTU_lev4_3	355	208	unassigned	2

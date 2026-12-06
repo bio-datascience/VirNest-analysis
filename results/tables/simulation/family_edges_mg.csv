@@ -1,0 +1,7 @@
+# n_used=231 threshold=0.10
+"group","Autographiviridae (cyano host)","Autographiviridae (no host id)","Autographiviridae (other host)","Zobellviridae","Kyanoviridae"
+"Autographiviridae (cyano host)",1044,710,48,20,280
+"Autographiviridae (no host id)",710,341,468,21,185
+"Autographiviridae (other host)",48,468,12367,160,31
+"Zobellviridae",20,21,160,110,0
+"Kyanoviridae",280,185,31,0,36536

@@ -1,0 +1,198 @@
+---
+title: "16_IBD_non_IBD_on_Vcontacv2_output"
+output: html_document
+date: "2023-08-28"
+---
+
+# Log Contrast IBD vs non-IBD on the output of Vcontactv2
+
+```{r}
+library(reticulate)
+#py_config()
+
+use_condaenv("../miniconda3/envs/trac_env", required = TRUE)
+#use_python("../miniconda3/envs/r-reticulate")
+#install_miniconda(force=TRUE)
+conda_install(packages = c("numpy", "scipy", "matplotlib", "pandas"))
+devtools::install_version("hsm", version = "0.2.0")
+conda_install(packages = "c-lasso", pip = TRUE)
+devtools::install_github("viettr/trac", force=TRUE)
+
+
+```
+
+```{r}
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("phyloseq")
+````
+
+
+```{r}
+library(Matrix)
+library(purrr)
+library(trac)
+library(ggplot2)
+library(pROC)
+#library(PRROC)
+library(ape)
+library(ggplot2)
+#library(tidyverse) # data wrangling and visualization
+#library(phyloseq) # microbiome data wrangling
+#library(kableExtra) # creating tables in rmarkdown
+source("utils_r_trac_log_contrast.R")
+```
+
+
+```{r}
+data_abundance_strategy1_vcon = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Vcontactv2_abundance/Abundance_strategy1_Vcontactv2_results.csv", row.names = "X")
+Log_contrast_strategy1_vcon = log_contrast_analysis_1(data_abundance_strategy1_vcon)
+
+write.csv(Log_contrast_strategy1_vcon$Out_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_strategy1_vcon.csv")
+write.csv(Log_contrast_strategy1_vcon$Out_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_strategy1_vcon_second.csv")
+write.csv(Log_contrast_strategy1_vcon$In_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_strategy1_vcon.csv")
+write.csv(Log_contrast_strategy1_vcon$In_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_strategy1_vcon_second.csv")
+
+
+
+data_abundance_strategy2_vcon = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Vcontactv2_abundance/Abundance_strategy2_Vcontactv2_results.csv", row.names = "X")
+Log_contrast_strategy2_vcon = log_contrast_analysis_1(data_abundance_strategy2_vcon)
+
+write.csv(Log_contrast_strategy2_vcon$Out_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_strategy2_vcon.csv")
+write.csv(Log_contrast_strategy2_vcon$Out_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_strategy2_vcon_second.csv")
+write.csv(Log_contrast_strategy2_vcon$In_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_strategy2_vcon.csv")
+write.csv(Log_contrast_strategy2_vcon$In_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_strategy2_vcon_second.csv")
+
+
+
+
+data_abundance_no_VC = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Contigs_abundance/Contigs_Abundance.csv", row.names = "X")
+Log_contrast_no_VC = log_contrast_analysis_1(data_abundance_no_VC)
+
+write.csv(Log_contrast_no_VC$Out_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Contigs/Log_contrast_CV_Contigs.csv")
+write.csv(Log_contrast_no_VC$Out_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Contigs/Log_contrast_CV_Contigs_second.csv")
+write.csv(Log_contrast_no_VC$In_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Contigs/Log_contrast_in_sample_Contigs.csv")
+write.csv(Log_contrast_no_VC$In_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Contigs/Log_contrast_in_sample_Contigs_second.csv")
+
+
+data_abundance_nSBM_on_vcon_s2 = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Vcontactv2_abundance/Abundance_nSBM_on_Vcontacv2_result_strategy2.csv", row.names = "X")
+Log_contrast_nSBM_on_vcon_s2 = log_contrast_analysis_1(data_abundance_nSBM_on_vcon_s2)
+
+write.csv(Log_contrast_nSBM_on_vcon_s2$Out_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_nSBMonVcont_replace_withID.csv")
+write.csv(Log_contrast_nSBM_on_vcon_s2$Out_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_nSBMonVcont_replace_withID_second.csv")
+write.csv(Log_contrast_nSBM_on_vcon_s2$In_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_nSBMonVcont_replace_withID.csv")
+write.csv(Log_contrast_nSBM_on_vcon_s2$In_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_nSBMonVcont_replace_withID_second.csv")
+
+
+data_abundance_nSBM_on_vcon = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Vcontactv2_abundance/Abundance_nSBM_on_Vcontacv2_result.csv", row.names = "X")
+Log_contrast_nSBM_on_vcon = log_contrast_analysis_1(data_abundance_nSBM_on_vcon)
+
+write.csv(Log_contrast_nSBM_on_vcon$Out_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_nSBMonVcont.csv")
+write.csv(Log_contrast_nSBM_on_vcon$Out_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_CV_nSBMonVcont_second.csv")
+write.csv(Log_contrast_nSBM_on_vcon$In_lambda, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_nSBMonVcont.csv")
+write.csv(Log_contrast_nSBM_on_vcon$In_non_zeros, "IBD_analysis/data/Log_contrast_result_IBD_prediction/Vcontacvt2_result/Log_contrast_in_sample_nSBMonVcont_second.csv")
+
+
+
+data_abundance_nSBM_on_vcon = read.csv("IBD_analysis/data/Abundance/Prediction_abundance/Vcontactv2_abundance/Abundance_nSBM_on_Vcontacv2_result.csv", row.names = "X")
+tree_nsbm_on_vcon <- read.tree("IBD_analysis/data/Vcontactv2_results/nSBM_on_Vcontactv2/Tree_nsbm_on_Vcontactv2_net.nwk")
+Trac_nSBM_on_vcon = Trac_analysis_1(data_abundance_nSBM_on_vcon, tree_nsbm_on_vcon)
+
+write.csv(Trac_nSBM_on_vcon$Out_lambda, "IBD_analysis/data/Trac_result_IBD_prediction/Vcontacvt2_result/Trac_CV_nSBMonVcont.csv")
+write.csv(Trac_nSBM_on_vcon$Out_non_zeros, "IBD_analysis/data/Trac_result_IBD_prediction/Vcontacvt2_result/Trac_CV_nSBMonVcont_second.csv")
+write.csv(Trac_nSBM_on_vcon$In_lambda, "IBD_analysis/data/Trac_result_IBD_prediction/Vcontacvt2_result/Trac_in_sample_nSBMonVcont.csv")
+write.csv(Trac_nSBM_on_vcon$In_non_zeros, "IBD_analysis/data/Trac_result_IBD_prediction/Vcontacvt2_result/Trac_in_sample_nSBMonVcont_second.csv")
+
+```
+
+
+
+
+```{r}
+df_path = "IBD_analysis/data/Abundance/MT_abundance/"
+tree_path = "IBD_analysis/plots/Abundance_plot/tree_for_plot/MT_abundance/"
+save_path = "IBD_analysis/plots/Abundance_plot/MT_plot/"
+
+list.files(df_path)
+```
+
+
+```{r}
+
+res1 = c()
+
+save_pathlc = "IBD_analysis/data/Log_contrast_result_IBD_prediction/MT_Log_contrast/" 
+
+for(i in sort(list.files("IBD_analysis/data/Abundance/MT_abundance/"))){
+  path_file = paste0("IBD_analysis/data/Abundance/MT_abundance/",i)
+  data_abundance_strategy1_vcon = read.csv(path_file, row.names = "X")
+  Log_contrast_strategy1_vcon = log_contrast_analysis_1(data_abundance_strategy1_vcon)
+  val = max(colMeans(Log_contrast_strategy1_vcon$Out_lambda))
+  print(val)
+  
+  save_path_LC = paste0(save_pathlc, "_LC_MT_",i)
+  write.csv(Log_contrast_strategy1_vcon$Out_lambda, save_path_LC)
+  res1 = c(res1, val)
+}
+
+res1
+
+p_df = sort(list.files("IBD_analysis/data/Abundance/MT_abundance/"))
+p_t = sort(list.files("IBD_analysis/data/Virus_Clusters/MT_VCs/trees/"))
+res2 = c()
+
+save_pathTrac = "IBD_analysis/data/Trac_result_IBD_prediction/MT_trac/" 
+
+for(i in 1:length(p_df)){
+  path_file_df = paste0("IBD_analysis/data/Abundance/MT_abundance/",p_df[i])
+  path_file_t = paste0("IBD_analysis/data/Virus_Clusters/MT_VCs/trees/",p_t[i])
+  
+  data_abundance_strategy1_vcon = read.csv(path_file_df, row.names = "X")
+  tree_1 <- read.tree(path_file_t)
+  Trac_1 = Trac_analysis_1(data_abundance_strategy1_vcon, tree_1)
+  val2 = max(colMeans(Trac_1$Out_lambda))
+  print(val2)
+  
+  save_path_TRAC = paste0(save_pathTrac, "_Trac_MT_",p_df[i])
+  write.csv(Trac_1$Out_lambda, save_path_TRAC)
+  res2 = c(res2, val2)
+}
+
+```
+
+
+
+```{r}
+res3 = c()
+
+save_pathlc = "IBD_analysis/data/Log_contrast_result_IBD_prediction/MT_Log_contrast/" 
+
+for(i in sort(list.files("IBD_analysis/data/Abundance/MT_abundance_lev1/"))){
+  path_file = paste0("IBD_analysis/data/Abundance/MT_abundance_lev1/",i)
+  data_abundance_strategy1_vcon = read.csv(path_file, row.names = "X")
+  Log_contrast_strategy1_vcon = log_contrast_analysis_1(data_abundance_strategy1_vcon, repetition = 10)
+  val3 = max(colMeans(Log_contrast_strategy1_vcon$Out_lambda))
+  print(val3)
+  
+  #save_path_LC = paste0(save_pathlc, "_LC_MT_",i)
+  #write.csv(Log_contrast_strategy1_vcon$Out_lambda, save_path_LC)
+  res3 = c(res3, val3)
+}
+
+#res1 0.8308866 0.8163934 0.8185126 0.8119108 0.8149543 0.8031292 0.8237220 0.8079788 0.8083851 0.8145196 0.8097300 0.8209341 0.8178925
+#res2 0.8357997 0.8037021 0.8232236 0.8314053 0.8386278 0.8086996 0.8032252 0.7813868 0.7878624 0.8389543 0.7754423 0.7782801 0.8113658
+#res3 0.7810787 0.7903112 0.7983982 0.7596325 0.7866605 0.8042808 0.7916954 0.7602190 0.8085383 0.7847595 0.7794954 0.7703797 0.7969997
+#res4 0.7806917 0.8067005 0.7637388 0.7533945 0.7513866 0.7813182 0.8293802 0.8073559 0.7518119 0.7575845 0.7297443 0.8105283 0.7674435
+#res5 0.7564613 0.7750896 0.7511011 0.7295208 0.7360360 0.7300947 0.7429858 0.7727897 0.7144362 0.7438455 0.7409748 0.8079329 0.7752815
+#res6 0.7304593 0.7788495 0.7694475 0.7366441 0.7319566 0.7356486 0.6879960 0.7241827 0.6808755 0.6547939 0.7191371 0.7717555 0.6992975
+#res7 0.6769425 0.7157051 0.7255578 0.7022467 0.7264598 0.7134094 0.7122066 0.6758822 0.7048181 0.6212206 0.6613670 0.6971998 0.7053077
+
+```
+
+
+
+
+
+
+

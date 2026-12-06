@@ -1,0 +1,14 @@
+{
+  "run": "run_A_reference",
+  "drive": "virnest_run_A",
+  "seed": 632741178,
+  "number_of_samples": 10,
+  "size_gbp_per_sample": "0.5",
+  "log_sigma": "1",
+  "gsa": true,
+  "pooled_gsa": false,
+  "mode": "differential",
+  "genomes": 602,
+  "query_fasta": "contigs_cohort.fasta",
+  "rationale": "calibrated reference: 10 samples, 0.5 Gbp each, moderate abundance spread"
+}

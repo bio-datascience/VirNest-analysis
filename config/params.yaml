@@ -1,0 +1,27 @@
+# Canonical analysis parameters -- the values used in the paper.
+# Individual scripts currently inline these; this file is the single source of
+# record (and a hook for future parameterization).
+
+graph_thresholds:
+  virnest: 0.8        # single-graph selected threshold
+  virnest_mg: 0.1     # multigraph selected threshold
+
+cross_validation:
+  reps: 50
+  train_fraction: 0.6667   # 2/3 train, 1/3 test
+  seed: per-rep set.seed(j)
+
+differential_abundance:
+  deseq2: poscounts
+  linda_alpha: 0.05
+  linda_pseudocount_added: 0.25   # added by run_linda() before linda(); LinDA's default winsorization (97th percentile)
+                                 # rounds the counts, then linda() adds its own pseudocount 0.5 (effective: 0.5)
+  significant_union: [deseq2, linda]   # Wilcoxon-CLR excluded from row selection
+
+prevalence_filter:        # vOTU retained if present (non-zero) in >= round(prevalence * n_samples)
+  prevalence: 0.05        # PRIMARY rule (loader default min_prevalence); self-scales per cohort
+  derived_min_samples:    # = round(0.05 * n), shown for reference only -- do NOT hard-code
+    ibd: 6                # n = 113
+    crc: 3                # n = 57
+
+vn_ranks_reported: [0, 3]   # V-R 0 compared with genera, V-R 3 with families (Table 1)

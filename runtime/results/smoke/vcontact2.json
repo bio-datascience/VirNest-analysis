@@ -1,0 +1,26 @@
+{
+  "tool": "vcontact2",
+  "contigs_file": "contigs_200.fasta",
+  "references": "none",
+  "steps": [
+    {
+      "step": "prodigal",
+      "wall_s": 23.68,
+      "peak_rss_gb": 0.045
+    },
+    {
+      "step": "gene2genome",
+      "wall_s": 0.46,
+      "peak_rss_gb": 0.0
+    },
+    {
+      "step": "vcontact2",
+      "wall_s": 9.79,
+      "peak_rss_gb": 0.87
+    }
+  ],
+  "n_proteins": 4508,
+  "contigs": 200,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "session_started_utc": "2026-10-22T14:10:32+00:00"
+}

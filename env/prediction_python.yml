@@ -1,0 +1,13 @@
+# Python environment of the prediction step (the solver behind trac and sparse log-contrast,
+# reached from R through reticulate). It reproduces the published AUCs.
+#   conda env create -p .conda-prediction -f env/prediction_python.yml
+# On osx-arm64, `make setup` instead builds the base from the exact export
+# env/prediction_python_osx-arm64.txt; both then install env/prediction_requirements.txt with pip.
+name: virnest-prediction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - pip
+  - pip:
+      - -r prediction_requirements.txt

@@ -1,0 +1,12 @@
+{"tool": "shared", "step": "prodigal", "wall_s": 823.43, "peak_rss_gb": 0.703, "finished_utc": "2026-10-22T21:32:20+00:00"}
+{"tool": "shared", "step": "mmseqs2", "wall_s": 965.78, "peak_rss_gb": 2.325, "finished_utc": "2026-10-22T21:48:26+00:00"}
+{"tool": "shared", "step": "protein_mapping", "wall_s": 3.12, "peak_rss_gb": 0.636, "finished_utc": "2026-10-22T21:48:29+00:00"}
+{"tool": "shared", "step": "protein_nsbm_fit", "wall_s": 5259.53, "peak_rss_gb": 11.004, "finished_utc": "2026-10-22T23:16:09+00:00"}
+{"tool": "VirNest", "step": "protein_trees", "wall_s": 155.69, "peak_rss_gb": 8.518, "finished_utc": "2026-10-22T23:19:01+00:00"}
+{"tool": "VirNest", "step": "presence_absence", "wall_s": 89.82, "peak_rss_gb": 9.435, "finished_utc": "2026-10-22T23:20:31+00:00"}
+{"tool": "VirNest", "step": "distance", "wall_s": 304.11, "peak_rss_gb": 10.679, "finished_utc": "2026-10-22T23:25:35+00:00"}
+{"tool": "VirNest", "step": "votu", "wall_s": 483.75, "peak_rss_gb": 11.389, "finished_utc": "2026-10-22T23:33:39+00:00"}
+{"tool": "VirNest-MG", "step": "protein_trees", "wall_s": 16.55, "peak_rss_gb": 9.035, "finished_utc": "2026-10-22T23:33:55+00:00"}
+{"tool": "VirNest-MG", "step": "presence_absence", "wall_s": 1254.3, "peak_rss_gb": 9.39, "finished_utc": "2026-10-22T23:54:50+00:00"}
+{"tool": "VirNest-MG", "step": "distance", "wall_s": 255.01, "peak_rss_gb": 10.766, "finished_utc": "2026-10-22T23:59:05+00:00"}
+{"tool": "VirNest-MG", "step": "votu", "wall_s": 221.58, "peak_rss_gb": 10.535, "finished_utc": "2026-10-23T00:02:46+00:00"}

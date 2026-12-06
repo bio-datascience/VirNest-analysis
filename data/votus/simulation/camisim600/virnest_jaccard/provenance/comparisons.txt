@@ -1,0 +1,234 @@
+== camisim600 t=0.2: buggy vs fixed (same protein fit)
+   sequences: reference 3340, other 3226, shared 3208
+   identical table: False
+   lev0      groups   940 vs   923   ARI 0.9843
+   lev1      groups   937 vs   920   ARI 0.9849
+   lev2      groups   937 vs   920   ARI 0.9849
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.2: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 3310, other 3340, shared 3102
+   identical table: False
+   lev0      groups   930 vs   940   ARI 0.9177
+   lev1      groups   925 vs   937   ARI 0.9286
+   lev2      groups   925 vs   937   ARI 0.9286
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.25: buggy vs fixed (same protein fit)
+   sequences: reference 3906, other 3778, shared 3762
+   identical table: False
+   lev0      groups  1038 vs  1031   ARI 0.9658
+   lev1      groups  1029 vs  1022   ARI 0.9893
+   lev2      groups  1029 vs  1022   ARI 0.9893
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.25: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 3859, other 3906, shared 3633
+   identical table: False
+   lev0      groups  1024 vs  1038   ARI 0.9489
+   lev1      groups  1017 vs  1029   ARI 0.9655
+   lev2      groups  1017 vs  1029   ARI 0.9655
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.3: buggy vs fixed (same protein fit)
+   sequences: reference 4520, other 4394, shared 4382
+   identical table: False
+   lev0      groups  1159 vs  1146   ARI 0.9791
+   lev1      groups  1155 vs  1141   ARI 0.9860
+   lev2      groups  1155 vs  1141   ARI 0.9860
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.3: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 4493, other 4520, shared 4282
+   identical table: False
+   lev0      groups  1158 vs  1159   ARI 0.9604
+   lev1      groups  1147 vs  1155   ARI 0.9778
+   lev2      groups  1147 vs  1155   ARI 0.9778
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.35: buggy vs fixed (same protein fit)
+   sequences: reference 5148, other 5037, shared 5007
+   identical table: False
+   lev0      groups  1277 vs  1271   ARI 0.9775
+   lev1      groups  1271 vs  1263   ARI 0.9790
+   lev2      groups  1271 vs  1263   ARI 0.9790
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.35: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 5134, other 5148, shared 4891
+   identical table: False
+   lev0      groups  1276 vs  1277   ARI 0.9524
+   lev1      groups  1266 vs  1271   ARI 0.9641
+   lev2      groups  1266 vs  1271   ARI 0.9641
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.4: buggy vs fixed (same protein fit)
+   sequences: reference 5555, other 5431, shared 5408
+   identical table: False
+   lev0      groups  1318 vs  1310   ARI 0.9792
+   lev1      groups  1304 vs  1297   ARI 0.9764
+   lev2      groups  1304 vs  1297   ARI 0.9764
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.4: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 5531, other 5555, shared 5285
+   identical table: False
+   lev0      groups  1318 vs  1318   ARI 0.9547
+   lev1      groups  1304 vs  1304   ARI 0.9607
+   lev2      groups  1304 vs  1304   ARI 0.9607
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.45: buggy vs fixed (same protein fit)
+   sequences: reference 6189, other 6039, shared 6028
+   identical table: False
+   lev0      groups  1388 vs  1377   ARI 0.9716
+   lev1      groups  1386 vs  1350   ARI 0.9277
+   lev2      groups  1359 vs  1350   ARI 0.9710
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.45: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 6142, other 6189, shared 5944
+   identical table: False
+   lev0      groups  1376 vs  1388   ARI 0.9386
+   lev1      groups  1353 vs  1386   ARI 0.9142
+   lev2      groups  1353 vs  1359   ARI 0.9366
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.5: buggy vs fixed (same protein fit)
+   sequences: reference 6463, other 6275, shared 6269
+   identical table: False
+   lev0      groups  1372 vs  1366   ARI 0.9505
+   lev1      groups  1328 vs  1365   ARI 0.8837
+   lev2      groups  1328 vs  1333   ARI 0.9783
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.5: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 6425, other 6463, shared 6232
+   identical table: False
+   lev0      groups  1358 vs  1372   ARI 0.8986
+   lev1      groups  1357 vs  1328   ARI 0.9053
+   lev2      groups  1328 vs  1328   ARI 0.9560
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.55: buggy vs fixed (same protein fit)
+   sequences: reference 7200, other 6983, shared 6973
+   identical table: False
+   lev0      groups  1328 vs  1354   ARI 0.9427
+   lev1      groups  1324 vs  1351   ARI 0.9338
+   lev2      groups  1269 vs  1316   ARI 0.9626
+   lev3      groups  1269 vs  1316   ARI 0.9626
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.55: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 7161, other 7200, shared 6992
+   identical table: False
+   lev0      groups  1329 vs  1328   ARI 0.9005
+   lev1      groups  1324 vs  1324   ARI 0.8911
+   lev2      groups  1274 vs  1269   ARI 0.9232
+   lev3      groups  1274 vs  1269   ARI 0.9232
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.6: buggy vs fixed (same protein fit)
+   sequences: reference 7544, other 7330, shared 7327
+   identical table: False
+   lev0      groups  1236 vs  1297   ARI 0.9246
+   lev1      groups  1222 vs  1285   ARI 0.9127
+   lev2      groups  1160 vs  1237   ARI 0.9425
+   lev3      groups  1160 vs  1237   ARI 0.9425
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.6: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 7515, other 7544, shared 7338
+   identical table: False
+   lev0      groups  1258 vs  1236   ARI 0.8978
+   lev1      groups  1243 vs  1222   ARI 0.8765
+   lev2      groups  1172 vs  1160   ARI 0.9106
+   lev3      groups  1172 vs  1160   ARI 0.9106
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.65: buggy vs fixed (same protein fit)
+   sequences: reference 7937, other 7741, shared 7738
+   identical table: False
+   lev0      groups  1121 vs  1181   ARI 0.9100
+   lev1      groups  1091 vs  1174   ARI 0.8878
+   lev2      groups  1015 vs  1099   ARI 0.9193
+   lev3      groups  1015 vs  1099   ARI 0.9193
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.65: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 7899, other 7937, shared 7758
+   identical table: False
+   lev0      groups  1110 vs  1121   ARI 0.8740
+   lev1      groups  1107 vs  1091   ARI 0.8387
+   lev2      groups  1085 vs  1015   ARI 0.7772
+   lev3      groups  1001 vs  1015   ARI 0.8861
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.7: buggy vs fixed (same protein fit)
+   sequences: reference 8351, other 8144, shared 8144
+   identical table: False
+   lev0      groups   898 vs  1042   ARI 0.8444
+   lev1      groups   828 vs  1040   ARI 0.6502
+   lev2      groups   808 vs   994   ARI 0.3918
+   lev3      groups   800 vs   894   ARI 0.2510
+   lev4      groups   764 vs   894   ARI 0.1495
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.7: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 8316, other 8351, shared 8208
+   identical table: False
+   lev0      groups   880 vs   898   ARI 0.7874
+   lev1      groups   829 vs   828   ARI 0.5685
+   lev2      groups   814 vs   808   ARI 0.3144
+   lev3      groups   796 vs   800   ARI 0.1962
+   lev4      groups   763 vs   764   ARI 0.1995
+   lev5      groups   676 vs   684   ARI 0.3049
+   lev6      groups   676 vs   684   ARI 0.3049
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.75: buggy vs fixed (same protein fit)
+   sequences: reference 8584, other 8441, shared 8441
+   identical table: False
+   lev0      groups   730 vs   898   ARI 0.7921
+   lev1      groups   581 vs   892   ARI 0.4674
+   lev2      groups   550 vs   810   ARI 0.2780
+   lev3      groups   538 vs   678   ARI 0.1780
+   lev4      groups   529 vs   678   ARI 0.0643
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.75: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 8565, other 8584, shared 8474
+   identical table: False
+   lev0      groups   736 vs   730   ARI 0.7413
+   lev1      groups   603 vs   581   ARI 0.4917
+   lev2      groups   570 vs   550   ARI 0.2528
+   lev3      groups   556 vs   538   ARI 0.1185
+   lev4      groups   542 vs   529   ARI 0.1271
+   lev5      groups   499 vs   494   ARI 0.2263
+   lev6      groups   451 vs   441   ARI 0.4000
+   lev7      groups   451 vs   441   ARI 0.4000
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.8: buggy vs fixed (same protein fit)
+   sequences: reference 8814, other 8698, shared 8698
+   identical table: False
+   lev0      groups   608 vs   774   ARI 0.7334
+   lev1      groups   329 vs   724   ARI 0.3733
+   lev2      groups   267 vs   666   ARI 0.1854
+   lev3      groups   243 vs   537   ARI 0.0845
+   lev4      groups   237 vs   430   ARI 0.0606
+   lev5      groups   235 vs   430   ARI 0.0424
+   lev_root  groups     1 vs     1   ARI 1.0000
+
+== camisim600 t=0.8: archived (manuscript) vs buggy rerun (other hash seed)
+   sequences: reference 8813, other 8814, shared 8759
+   identical table: False
+   lev0      groups   601 vs   608   ARI 0.6963
+   lev1      groups   320 vs   329   ARI 0.4909
+   lev2      groups   250 vs   267   ARI 0.2136
+   lev3      groups   231 vs   243   ARI 0.1125
+   lev4      groups   224 vs   237   ARI 0.1152
+   lev5      groups   220 vs   235   ARI 0.1528
+   lev6      groups   213 vs   230   ARI 0.2609
+   lev7      groups   213 vs   215   ARI 0.6754
+   lev_root  groups     1 vs     1   ARI 1.0000

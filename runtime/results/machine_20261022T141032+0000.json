@@ -1,0 +1,23 @@
+{
+  "session_started_utc": "2026-10-22T14:10:32+00:00",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_logical_cores": 8,
+  "cpu_physical_cores": 4,
+  "ram_total_gb": 54.8,
+  "ram_available_at_start_gb": 53.1,
+  "gpu": "none",
+  "disk_free_gb": 219.9,
+  "os": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "colab_runtime_guess": "High-RAM",
+  "versions": {
+    "graph_tool": "2.67",
+    "unifrac": "1.3.0",
+    "prodigal_virnest": "Prodigal V2.6.3: February, 2016",
+    "mmseqs2_virnest": "18.8cc5c",
+    "vcontact2": "vcontact2: error: unrecognized arguments: --version",
+    "diamond": "diamond version 2.2.8",
+    "vcontact3": "vcontact3: error: unrecognized arguments: --version",
+    "mmseqs2_vcontact3": "18.8cc5c",
+    "virnest": "0.1.0"
+  }
+}

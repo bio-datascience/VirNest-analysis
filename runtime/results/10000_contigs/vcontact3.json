@@ -1,0 +1,24 @@
+{
+  "tool": "vcontact3",
+  "contigs_file": "contigs_10000.fasta",
+  "references": "vConTACT3 database v230 (prokaryotes)",
+  "steps": [
+    {
+      "step": "vcontact3",
+      "wall_s": 1152.92,
+      "peak_rss_gb": 50.32
+    }
+  ],
+  "n_proteins": null,
+  "faa_counts": {
+    "out_vc3/HMMprofile.0.3.merged.faa": 766043,
+    "out_vc3/HMMprofile.0.4.merged.faa": 766043,
+    "out_vc3/HMMprofile.0.5.merged.faa": 766043,
+    "out_vc3/HMMprofile.0.6.merged.faa": 766043,
+    "out_vc3/HMMprofile.0.7.merged.faa": 766043,
+    "out_vc3/contigs_10000.faa": 220444
+  },
+  "contigs": 10000,
+  "cpu_model": "AMD EPYC 7B12",
+  "session_started_utc": "2026-10-22T15:09:14+00:00"
+}

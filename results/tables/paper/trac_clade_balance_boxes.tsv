@@ -1,0 +1,7 @@
+panel	colour	box_first	box_last	node	node_first	node_last	n_votus	jaccard	trac_agg	share_samples_clade_empty
+ibd_virnest	#2C5AA0	277	286	vOTU_lev6_0	277	286	10	1	0.84	0.283
+ibd_virnestmg	#2E7D32	162	198	vOTU_lev3_50	162	198	37	1	0.42	0.018
+ibd_vcontact3	#E08214	79	120	Petitvirales	79	120	42	1	0.9	0
+crc_virnest	#2C5AA0	258	267	vOTU_lev3_8	258	267	10	1	0.62	0.368
+crc_virnestmg	#2E7D32	189	204	vOTU_lev4_3	189	204	16	1	0.88	0.158
+crc_vcontact3	#E08214	1	37	Crassvirales	1	37	37	1	0.5	0.228

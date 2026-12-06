@@ -1,0 +1,17 @@
+{
+  "tool": "vcontact3",
+  "contigs_file": "contigs_200.fasta",
+  "references": "vConTACT3 database v230 (prokaryotes)",
+  "steps": [
+    {
+      "step": "vcontact3",
+      "wall_s": 709.85,
+      "peak_rss_gb": 37.933
+    }
+  ],
+  "n_proteins": 550107,
+  "proteins_file": "out_vc3/HMMprofile.0.3.merged.faa",
+  "contigs": 200,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "session_started_utc": "2026-10-22T14:10:32+00:00"
+}

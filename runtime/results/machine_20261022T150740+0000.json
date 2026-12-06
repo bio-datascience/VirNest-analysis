@@ -1,0 +1,12 @@
+{
+  "session_started_utc": "2026-10-22T15:07:40+00:00",
+  "cpu_model": "AMD EPYC 7B12",
+  "cpu_logical_cores": 8,
+  "cpu_physical_cores": 4,
+  "ram_total_gb": 54.8,
+  "ram_available_at_start_gb": 53.1,
+  "gpu": "none",
+  "disk_free_gb": 219.9,
+  "os": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "colab_runtime_guess": "High-RAM"
+}
