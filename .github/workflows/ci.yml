@@ -37,6 +37,14 @@ jobs:
       - uses: r-lib/actions/setup-r@v2
         with:
           r-version: '4.4.2'
+      # System libraries of the pinned R packages: the Linux binaries of igraph need
+      # GLPK at load time ("error testing if 'igraph' can be loaded" without it).
+      - name: System libraries for the R packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libglpk-dev libgmp-dev libxml2-dev libcurl4-openssl-dev \
+            libssl-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev \
+            libpng-dev libtiff5-dev libjpeg-dev
       # Restore the exact package versions of renv.lock (the ones the analysis was
       # verified with). Resolving the newest versions instead failed with
       # "dependency conflict" on every run since September 2026.
