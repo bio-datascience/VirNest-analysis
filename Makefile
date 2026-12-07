@@ -27,7 +27,7 @@ export VIRNEST_ALLOW_OTHER_PYTHON
 
 .PHONY: help setup all datasets simulation hierarchy prediction check-prediction-python da \
         figures figures-sim figures-cohort figure-threshold figure-distances figure-runtime \
-        votus paper test docs clean fetch-data \
+        votus paper readme-figures test docs clean fetch-data \
         check-data check-data-sim check-data-cohort
 
 help:
@@ -42,6 +42,7 @@ help:
 	@echo "  figures-cohort per-method prediction and DA plots         (cohort data + results)"
 	@echo "  figures        both of the above"
 	@echo "  paper          Figs 2-6, S3, S6-S15 and the data behind Table S5, manuscript file names"
+	@echo "  readme-figures the README images (docs/img) from the paper figures; after make paper"
 	@echo "  figure-threshold / figure-distances  recompute Fig S2's table / draw Fig S4 (data deposit)"
 	@echo "  fetch-data     download the data deposit (Zenodo) and Virus-Host DB"
 	@echo "  votus          re-run VirNest from the protein networks (hours per run; data deposit)"
@@ -255,6 +256,11 @@ paper: check-data
 	$(RS) src/paper/figS13_multi_scale.R
 	$(RS) src/paper/fig6_da_panel.R ibd
 	$(RS) src/paper/fig6_da_panel.R crc   # Fig. S14: same layout as Fig. 6
+
+# README images: PNGs of the paper figures; Fig. 5 is drawn with its IBD row only.
+readme-figures:
+	$(RS) src/paper/fig5_prediction.R results/figures/readme transposed config/fig5_boxes.csv fig5_ibd_prediction ibd
+	$(PY) tools/readme_figures.py
 
 # The smoke test redraws Fig. S1 from the threshold-robustness tables, which are
 # generated (data/downstream), not committed: build them first on a fresh clone.

@@ -56,14 +56,16 @@ VARIANT = if (length(args) >= 2) args[2] else "rows"
 stopifnot(VARIANT %in% c("rows", "transposed"))
 BOX_CSV = if (length(args) >= 3) args[3] else file.path(OUT_DIR, "manual_boxes.csv")
 STEM = if (length(args) >= 4) args[4] else "prediction_ibd_crc_combined"
+# Cohort rows to draw (5th argument, e.g. "ibd" for the README figure). The abundance colour
+# scale is always shared by both cohorts, so a one-row figure uses the colours of the paper.
+SHOW = if (length(args) >= 5) strsplit(args[5], ",")[[1]] else c("ibd", "crc")
 MANUAL = read_manual_boxes(BOX_CSV)
 TRANSPOSED = VARIANT == "transposed"
 ROC_LWD = 2.1   # was 1.05
 
 # Canvas and type. Authored on an 18 x 11 in canvas, placed at \hsize (6.60 in):
 # printed = authored x 0.367, so 17-19 pt authored prints at ~6-7 pt.
-W = 18; H = 11
-SZ = list(base = 20, title = 20, strip = 18, strip_pad = 1.5, axis_title = 19, circle_range = c(1.4, 5.0))  # text ~6 pt at 6.7 in
+SZ =list(base = 20, title = 20, strip = 18, strip_pad = 1.5, axis_title = 19, circle_range = c(1.4, 5.0))  # text ~6 pt at 6.7 in
 HEAD_SIZE = 24; ROW_SIZE = 25; TAG_SIZE = 25
 LEG_TITLE_SIZE = 20; LEG_TEXT_SIZE = 18
 
@@ -71,6 +73,9 @@ CFG = panel_study_cfg(REPO)
 STRIPS = list(ibd = c(Healthy = "Healthy", Ulcerative_colitis = "UC", `Crohn's_disease` = "CD"),
               crc = c(Healthy = "Healthy", Cancer = "Cancer"))
 STUDIES = c("ibd", "crc")
+stopifnot(length(SHOW) >= 1, all(SHOW %in% STUDIES))
+ROW_LAB = c(ibd = "IBD", crc = "CRC")
+W = 18; H = 11 * (0.26 + length(SHOW) / 2) / 1.26   # 11 in for the two-row paper figure; same row and legend heights
 
 # ---- data for the six hierarchy panels ------------------------------------
 PD = list()
@@ -82,7 +87,7 @@ message("shared abundance scale: 0 to ", LIMITS[2], " (max log2 abundance ", rou
 
 # ---- panels ---------------------------------------------------------------
 panels = list(); i = 0; BOXES = list()
-for (st in STUDIES) {
+for (st in SHOW) {
   for (m in PANEL_METHODS) {
     i = i + 1
     pd = PD[[paste(st, m$key)]]
@@ -121,35 +126,40 @@ for (st in STUDIES) {
 # ---- shared AUC table (replaces the two inset tables) ---------------------
 auc_rows = list()
 for (m in ROC_MODELS) {
-  vals = sapply(STUDIES, function(st) {
+  vals = sapply(SHOW, function(st) {
     c1 = roc_curve_for(file.path(REPO, sprintf("data/downstream/%s/prediction/%s_%s.rds", st, m$file, st)))
     if (is.null(c1)) return(c(NA, NA)) else return(c(c1$auc, c1$auc_se))
   })
-  auc_rows[[length(auc_rows) + 1]] = data.frame(vOTU = m$lab, Model = m$model, col = m$col, lty = m$lty,
-    ibd = vals[1, "ibd"], ibd_se = vals[2, "ibd"], crc = vals[1, "crc"], crc_se = vals[2, "crc"])
+  row = data.frame(vOTU = m$lab, Model = m$model, col = m$col, lty = m$lty)
+  for (st in SHOW) { row[[st]] = vals[1, st]; row[[paste0(st, "_se")]] = vals[2, st] }
+  auc_rows[[length(auc_rows) + 1]] = row
 }
 AUC = do.call(rbind, auc_rows)
 fmt = function(a, s) ifelse(is.na(a), "", sprintf("%.2f \u00b1 %.2f", a, s))
-tab_df = data.frame(` ` = "", vOTU = AUC$vOTU, Model = AUC$Model,
-                    IBD = fmt(AUC$ibd, AUC$ibd_se), CRC = fmt(AUC$crc, AUC$crc_se), check.names = FALSE)
+tab_df = data.frame(` ` = "", vOTU = AUC$vOTU, Model = AUC$Model, check.names = FALSE)
+ONE = length(SHOW) == 1   # one cohort: the column itself is headed "Mean AUC ± SE"
+for (st in SHOW) tab_df[[if (ONE) "Mean AUC ± SE" else ROW_LAB[[st]]]] = fmt(AUC[[st]], AUC[[paste0(st, "_se")]])
 n = nrow(tab_df); k = ncol(tab_df)
 face = matrix("plain", n, k)
-face[which.max(AUC$ibd), 4] = "bold"; face[which.max(AUC$crc), 5] = "bold"
-hj = matrix(rep(c(0.5, 0, 0, 1, 1), each = n), n, k); xx = matrix(rep(c(0.5, 0.05, 0.05, 0.95, 0.95), each = n), n, k)
+for (j in seq_along(SHOW)) face[which.max(AUC[[SHOW[j]]]), 3 + j] = "bold"
+HJ = c(0.5, 0, 0, rep(1, length(SHOW))); XX = c(0.5, 0.05, 0.05, rep(0.95, length(SHOW)))
+hj = matrix(rep(HJ, each = n), n, k); xx = matrix(rep(XX, each = n), n, k)
 TAB_SIZE = 17
 tg = gridExtra::tableGrob(tab_df, rows = NULL, theme = gridExtra::ttheme_minimal(
   base_size = TAB_SIZE, padding = unit(c(5, 2.2), "mm"),
   core = list(fg_params = list(fontface = as.vector(face), hjust = as.vector(hj), x = as.vector(xx),
                                fontfamily = "Helvetica")),
-  colhead = list(fg_params = list(fontface = "bold", hjust = c(0.5, 0, 0, 1, 1),
-                                  x = c(0.5, 0.05, 0.05, 0.95, 0.95), fontfamily = "Helvetica"))))
-tg = gtable::gtable_add_rows(tg, unit(1.4, "lines"), pos = 0)
-tg = gtable::gtable_add_grob(tg, grid::textGrob("Mean AUC \u00b1 SE", x = 0.98, hjust = 1,
-       gp = grid::gpar(fontface = "bold", fontsize = TAB_SIZE, fontfamily = "Helvetica")), t = 1, l = 4, r = 5)
+  colhead = list(fg_params = list(fontface = "bold", hjust = HJ,
+                                  x = XX, fontfamily = "Helvetica"))))
+if (!ONE) {
+  tg = gtable::gtable_add_rows(tg, unit(1.4, "lines"), pos = 0)
+  tg = gtable::gtable_add_grob(tg, grid::textGrob("Mean AUC \u00b1 SE", x = 0.98, hjust = 1,
+         gp = grid::gpar(fontface = "bold", fontsize = TAB_SIZE, fontfamily = "Helvetica")), t = 1, l = 4, r = k)
+}
 for (r in seq_len(n)) tg = gtable::gtable_add_grob(tg,
   grid::linesGrob(x = unit(c(0.1, 0.9), "npc"), y = unit(c(0.5, 0.5), "npc"),
                   gp = grid::gpar(col = AUC$col[r], lwd = 4.2, lty = AUC$lty[r])),
-  t = r + 2, l = 1, name = paste0("sw", r))
+  t = r + if (ONE) 1 else 2, l = 1, name = paste0("sw", r))
 auc_table = ggplotify::as.ggplot(tg)
 
 # ---- headings, row labels, shared legend ----------------------------------
@@ -157,7 +167,7 @@ txt = function(s, size, angle = 0) ggplot() + theme_void() +
   annotate("text", x = 0.5, y = 0.5, label = s, size = size / .pt, fontface = "bold",
            family = "Helvetica", angle = angle) + xlim(0, 1) + ylim(0, 1)
 heads = lapply(c("VirNest", "VirNest-MG", "vConTACT3", "ROC curves"), txt, size = HEAD_SIZE)
-rowlab = lapply(c("IBD", "CRC"), txt, size = ROW_SIZE, angle = 90)
+rowlab = lapply(unname(ROW_LAB[SHOW]), txt, size = ROW_SIZE, angle = 90)
 
 guide_of = function(pl, pad_bottom = 0) {
   g = ggplotGrob(pl + theme_void(base_family = "Helvetica") +
@@ -194,12 +204,11 @@ legend_row = patchwork::wrap_plots(guides_col, auc_table, nrow = 1, widths = c(2
 
 # ---- assembly -------------------------------------------------------------
 blank = ggplot() + theme_void()
-grid_cells = c(list(blank), heads,
-               list(rowlab[[1]]), panels[1:4],
-               list(rowlab[[2]]), panels[5:8])
+grid_cells = c(list(blank), heads)
+for (j in seq_along(SHOW)) grid_cells = c(grid_cells, list(rowlab[[j]]), panels[(4 * j - 3):(4 * j)])
 body = patchwork::wrap_plots(grid_cells, ncol = 5, widths = c(0.07, 1, 1, 1, 1.02),
-                             heights = c(0.07, 1, 1))
-fig = (body / legend_row) + patchwork::plot_layout(heights = c(1, 0.26)) &
+                             heights = c(0.07, rep(1, length(SHOW))))
+fig = (body / legend_row) + patchwork::plot_layout(heights = c(length(SHOW) / 2, 0.26)) &
   theme(plot.tag = element_text(face = "bold", size = TAG_SIZE, family = "Helvetica"),
         plot.background = element_rect(fill = "white", colour = NA))
 

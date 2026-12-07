@@ -8,6 +8,8 @@ data/**
 # Generated analysis tables + transient plots now live under data/downstream and
 # are already covered by the data/** rule above; curated figures under
 # results/figures ARE committed. Regenerated figures overwrite the committed ones.
+# make readme-figures: intermediate PDF of the IBD-only Fig. 5 (the PNG in docs/img is committed)
+results/figures/readme/
 # result CSVs that sit next to code (e.g. vConTACT2 comparison outputs) are data, not code
 pipeline/**/*.csv
 

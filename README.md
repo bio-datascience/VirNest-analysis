@@ -16,9 +16,10 @@ colorectal cancer).
 | **VirNest package** | https://github.com/bio-datascience/VirNest |
 | **Package documentation** | https://bio-datascience.github.io/VirNest |
 | **Data deposit** (files too large for git) | Zenodo, DOI [10.5281/zenodo.24896557](https://doi.org/10.5281/zenodo.24896557) |
-| **This repository, archived** | Zenodo, DOI to follow with release v1.0.0 |
+| **This repository, archived** | Zenodo, DOI [10.5281/zenodo.24925559](https://doi.org/10.5281/zenodo.24925559) (v1.0.0) |
 
-The manuscript's results were produced with VirNest 0.1.0, included here as a wheel
+The manuscript's results were produced with VirNest 0.1.0
+([doi:10.5281/zenodo.20717679](https://doi.org/10.5281/zenodo.20717679)), included here as a wheel
 (`camisim/package/virnest-0.1.0-py3-none-any.whl`); see [`SCIENTIFIC_PROVENANCE.md`](SCIENTIFIC_PROVENANCE.md).
 To run VirNest on your own contigs, install the current release and follow its documentation.
 
@@ -38,7 +39,7 @@ make simulation && make paper   # Table 1, Figure 4
 
 ### Predicting disease status
 
-<img src="docs/img/fig5_ibd_prediction.png" alt="vOTU abundance heatmaps ordered by the inferred hierarchy, with selection frequencies and averaged ROC curves for healthy versus IBD" width="100%">
+<img src="docs/img/fig5_ibd_prediction.png" alt="IBD row of Figure 5: vOTU abundance heatmaps ordered by the inferred hierarchy, with selection frequencies, aggregated clades and averaged ROC curves for healthy versus IBD" width="100%">
 
 Healthy vs IBD, 113 samples, 50 random two-thirds/one-third splits. VirNest-MG reaches **0.755 AUC** with trac, against 0.649 for vConTACT2 and 0.656 for vConTACT3.
 
