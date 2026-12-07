@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use these analyses, please cite the article below."
+title: "VirNest-analysis: code and figures for the VirNest paper"
+type: software
+authors:
+  - family-names: Pugno
+    given-names: Daniele
+    affiliation: "LMU Munich; Institute of Computational Biology, Helmholtz Munich"
+  - family-names: Ru
+    given-names: Jinlong
+    affiliation: "Technical University of Munich; Institute of Virology, Helmholtz Munich"
+  - family-names: Deng
+    given-names: Li
+    affiliation: "Technical University of Munich; Institute of Virology, Helmholtz Munich"
+  - family-names: Müller
+    given-names: Christian L.
+    affiliation: "LMU Munich; Institute of Computational Biology, Helmholtz Munich; Flatiron Institute"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/bio-datascience/VirNest-analysis"
+abstract: >-
+  Scripts, pipelines and figure code that reproduce every number, table and figure of the
+  VirNest paper. The input data are archived on Zenodo (DOI 10.5281/zenodo.24896557) and the
+  VirNest package is at https://github.com/bio-datascience/VirNest.
+keywords:
+  - virome
+  - metagenomics
+  - vOTU
+  - bacteriophage
+  - reproducibility
+references:
+  - type: data
+    title: "VirNest-analysis data"
+    doi: "10.5281/zenodo.24896557"
+    authors:
+      - family-names: Pugno
+        given-names: Daniele
+  - type: software
+    title: "VirNest"
+    url: "https://github.com/bio-datascience/VirNest"
+    authors:
+      - family-names: Pugno
+        given-names: Daniele
+preferred-citation:
+  type: article
+  title: "Learning nested protein and virus representations from viral metagenomic data with VirNest"
+  authors:
+    - family-names: Pugno
+      given-names: Daniele
+    - family-names: Ru
+      given-names: Jinlong
+    - family-names: Deng
+      given-names: Li
+    - family-names: Müller
+      given-names: Christian L.
+  journal: "BMC Bioinformatics (submitted)"
